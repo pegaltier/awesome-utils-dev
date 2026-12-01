@@ -489,6 +489,7 @@
 -   <https://www.corpusiq.io/>
 -   <https://smithery.ai/>
 -   <https://glama.ai/>
+-   <https://alexandria.firecrawl.dev/>
 
 ## TOOLS: PROMPT
 
@@ -1761,7 +1762,7 @@
 -   <https://github.com/karpathy/rendergit>
 -   <https://github.com/steipete/summarize>
 -   <https://github.com/unclecode/crawl4ai>
--   <https://github.com/mendableai/firecrawl>
+-   <https://github.com/firecrawl/firecrawl>
 -   <https://github.com/microsoft/markitdown>
 -   <https://github.com/BrowserCash/teracrawl>
 -   <https://github.com/mishushakov/llm-scraper>
@@ -1893,6 +1894,7 @@
 -   <https://github.com/idosal/git-mcp>
 -   <https://github.com/anthropics/dxt>
 -   <https://github.com/tobi/qmd>
+-   <https://github.com/firecrawl/firecrawl-mcp-server>
 
 ## LIB: BPE
 
