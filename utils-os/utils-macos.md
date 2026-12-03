@@ -65,6 +65,7 @@
 
 ## TOOLS
 
+-   <https://lanbridge.cc/>
 -   <https://github.com/NeoPanic/Glim>
 -   <https://github.com/jdx/mise>
 -   <https://github.com/iina/iina>

@@ -24,6 +24,7 @@
 -   <https://cmder.app/>
 -   <https://winstall.app/>
 -   <https://winhance.net/>
+-   <https://lanbridge.cc/>
 -   <https://www.getpaint.net/>
 -   <https://getgreenshot.org/>
 -   <https://www.scootersoftware.com/>
