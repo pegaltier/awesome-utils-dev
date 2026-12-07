@@ -1418,6 +1418,7 @@
 -   <https://github.com/Crosstalk-Solutions/project-nomad>
 -   <https://soverius.ai/blog/implementing-a-tiny-harness>
 -   <https://github.com/nico-martin/gemma4-browser-extension>
+-   <https://github.com/DanielChernov7/llm-memory-requirements>
 -   <https://github.com/ggml-org/llama.cpp/blob/master/docs%2Fdocker.md>
 -   <https://github.com/cactus-compute/cactus-hybrid>
 -   <https://github.com/Niko1221/Strata>
