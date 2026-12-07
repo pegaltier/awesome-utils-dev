@@ -1185,7 +1185,7 @@
 -   <https://fengmyshui.com/>
 -   <https://www.headshotpro.com/>
 -   <https://openai.com/dall-e-2>
--   <https://stablediffusionweb.com/>
+-   <https://yeri.ai/>
 -   <https://huggingface.co/>
 -   <https://modelscope.cn/>
 -   <https://avatarai.me/>
