@@ -291,6 +291,7 @@
 
 ## HOST SERVICES GPU
 
+-   <https://verda.com/>
 -   <https://cloud.lambda.ai/>
 -   <https://www.runpod.io/articles>
 -   <https://www.hyperstack.cloud/>

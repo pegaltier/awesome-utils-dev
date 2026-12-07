@@ -796,9 +796,11 @@
 -   <https://github.com/yc-software/qm>
 -   <https://github.com/1jehuang/jcode>
 -   <https://github.com/HKUDS/OpenHarness>
+-   <https://github.com/microsoft/FreeHand>
 -   <https://github.com/xai-org/grok-build>
 -   <https://github.com/Gitlawb/openclaude>
 -   <https://github.com/truefoundry/trueforge>
+-   <https://github.com/pegaltier/Freehand-tui>
 -   <https://github.com/NousResearch/hermes-agent>
 -   <https://github.com/deepseek-ai/deepseek-harness>
 -   <https://github.com/PrimeIntellect-ai/prime-agent>
@@ -1390,6 +1392,7 @@
 -   <https://github.com/amd/gaia>
 -   <https://github.com/antirez/ds4>
 -   <https://github.com/lmstudio-ai>
+-   <https://github.com/upzare/Waffy>
 -   <https://github.com/kessler/gemma>
 -   <https://github.com/mudler/LocalAI>
 -   <https://github.com/mlc-ai/web-llm>

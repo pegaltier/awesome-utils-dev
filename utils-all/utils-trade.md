@@ -462,6 +462,9 @@
 -   <https://support.google.com/docs/answer/3093281?hl=en>
 -   <https://github.com/jensnesten/rust_bt>
 
+## TOOLS: FORWARD
+-   <https://atsforwardtest.com/>
+
 ## TOOLS: ONLINE
 
 -   <https://www.thealexoneill.com/performance>
@@ -824,6 +827,9 @@
 
 -   <https://www.jaredwolff.com/blog/the-anatomy-of-a-metatrader4-indicator/>
 -   <https://github.com/TheSnowGuru/PyTrader-python-mt4-mt5-trading-api-connector-drag-n-drop>
+-   <https://github.com/davalillo/mt5-docker>
+-   <https://github.com/gmag11/MetaTrader5-Docker>
+-   <https://github.com/nodalytics/metatrader-terminal>
 -   <https://github.com/geraked/metatrader5>
 -   <https://github.com/sibvic/mq5-templates>
 -   <https://github.com/peterthomet/MetaTrader-5-and-4-Tools>
@@ -1008,6 +1014,7 @@
 -   <https://github.com/carlosmiei/node-binance-api>
 -   <https://github.com/himalaya-quant/hq-ctrader-x>
 -   <https://github.com/alpacahq/alpaca-trade-api-js> \*
+-   <https://github.com/clear-street/clear-street-typescript>
 -   <https://github.com/alpacahq/typescript-sdk>
 -   <https://github.com/ccxt/node-binance-api>
 -   <https://github.com/Kucoin/kucoin-node-sdk> \*
@@ -1288,6 +1295,7 @@
 
 ### OSS: JAVASCRIPT: QUOTES / FINANCIAL DATA
 
+-   <https://github.com/imxeno/tv-realtime>
 -   <https://github.com/endenwer/tradingview-ws>
 -   <https://github.com/Alinebm17/finance-api-tool>
 
