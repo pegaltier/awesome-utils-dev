@@ -77,6 +77,7 @@
 -   <https://github.com/seifip/kilobat-cli>
 -   <https://github.com/dwarvesf/hidden>
 -   <https://github.com/leits/MeetingBar>
+-   <https://snapapp.im/> (Native macOS menu-bar screenshot, annotation, redaction, and offline OCR tool)
 -   <https://github.com/kando-menu/kando>
 -   <https://github.com/josejuanqm/docky>
 -   <https://github.com/rxhanson/Rectangle>
