@@ -259,3 +259,4 @@ Solution 2
 9.  Open Window > Organizer you should find the previously performed build
 10. Click on Distribute > Ad Hoc > Next (default) > Select the Ad Hoc profile > Next > Choose the destination path
 11. You have your IPA which you can distribute via <https://www.diawi.com/>
+-   [SnapApp](https://snapapp.im/) - Native macOS menu-bar screenshot, annotation, redaction, and offline OCR tool (Homebrew Cask & Mac App Store)
