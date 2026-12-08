@@ -1401,6 +1401,8 @@
 -   <https://github.com/ItzCrazyKns/Vane>
 -   <https://github.com/JustVugg/colibri>
 -   <http://github.com/menloresearch/jan>
+-   <https://github.com/off-grid-ai/OGAD>
+-   <https://github.com/off-grid-ai/OGAM>
 -   <https://github.com/AlexsJones/llmfit>
 -   <https://github.com/kessler/gemma-gem>
 -   <https://github.com/RightNow-AI/picolm>
