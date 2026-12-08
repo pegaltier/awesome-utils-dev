@@ -450,6 +450,7 @@
 -   <https://github.com/vriteio/vrite>
 -   <https://github.com/typst/typst>
 -   <https://www.mendable.ai/>
+-   <https://github.com/hanzili/jsonl-flatten-pii-cli>
 
 ## OSS: DESIGN
 
