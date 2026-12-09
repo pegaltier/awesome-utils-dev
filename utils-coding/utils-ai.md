@@ -797,6 +797,8 @@
 -   <https://github.com/yc-software/qm>
 -   <https://github.com/1jehuang/jcode>
 -   <https://github.com/HKUDS/OpenHarness>
+-   <https://github.com/earendil-works/pi>
+-   <https://github.com/soverius-ai/pi-kit>
 -   <https://github.com/microsoft/FreeHand>
 -   <https://github.com/xai-org/grok-build>
 -   <https://github.com/Gitlawb/openclaude>
@@ -807,6 +809,9 @@
 -   <https://github.com/PrimeIntellect-ai/prime-agent>
 -   <https://github.com/deepseek-ai/dsh-superagent-prototype>
 -   <https://github.com/anywhere-labs/deepseek-harness-desktop>
+
+## TOOLS: CODING: MULTI HARNESS
+-   <https://github.com/Asymptote-Labs/agent-beacon>
 
 ## TOOLS: CODING: OSS DEBUG
 
@@ -2083,6 +2088,7 @@
 -   <https://github.com/simonw/llm>
 -   <https://github.com/getzep/zep>
 -   <https://github.com/01-ai/Yi>
+
 ## LIB: LLM: TELEMETRY / OBSERVABILITY / MONITOR / MANAGEMENT
 
 -   <https://github.com/comet-ml/opik>
