@@ -2079,7 +2079,6 @@
 -   <https://github.com/simonw/llm>
 -   <https://github.com/getzep/zep>
 -   <https://github.com/01-ai/Yi>
-
 ## LIB: LLM: TELEMETRY / OBSERVABILITY / MONITOR / MANAGEMENT
 
 -   <https://github.com/comet-ml/opik>
@@ -2087,6 +2086,9 @@
 -   <https://github.com/Helicone/helicone>
 -   <https://github.com/Nasiko-Labs/nasiko>
 -   <https://github.com/traceloop/openllmetry-js>
+
+## LIB: LLM: LEARN
+-   <https://github.com/w3cj/how-llms-work>
 
 ## LIB: DEEP LEARNING / NEURAL
 
