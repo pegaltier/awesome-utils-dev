@@ -12,7 +12,7 @@ in RL computer learn through trial and error. getting negative and positive feed
 - https://youtu.be/BUTjcAjfMgY?t=1489
 
 in ML the goal is to search the parameters with the minimal "Loss function" to do that we use the gradiant descent https://youtu.be/BUTjcAjfMgY?t=976
-in ML the goal is to maximize the "Reward function" so it uses a gradiant ascent instead https://youtu.be/BUTjcAjfMgY?t=1560
+in RL the goal is to maximize the "Reward function" so it uses a gradiant ascent instead https://youtu.be/BUTjcAjfMgY?t=1560
 
 ## RL
 
