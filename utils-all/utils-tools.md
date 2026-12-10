@@ -924,3 +924,7 @@ _The programmers Notebook_
 
 -   [Shawn Axsom](https://github.com/axs221/dotfiles)
     -   neovim, fish shell, tmuxinator, Hyper.js, etc
+
+## Developer Security & Verification APIs
+
+-   [OLEG x402 Tools](https://x402.fored.id) - Pay-per-call Base USDC (x402 v2) verification API & remote Streamable HTTP MCP server (`/mcp`) for DNS/TLS, webhook security, JSON Schema, SEO/sitemap, x402 compliance probing, and GitHub repo health audits (plus free 10s scanner at [fored.id/audit](https://fored.id/audit)).
