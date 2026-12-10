@@ -12,6 +12,7 @@
 -   <https://github.com/omnibrain/svguitar>
 -   <https://github.com/tidalcycles/tidal/>
 -   <https://github.com/roncanfil/spotify-playlists>
+-   <https://audiovisualizeronline.com/>
 
 ## SOUNDPACKS
 
