@@ -126,6 +126,7 @@
 -   <https://it-tools.tech/>
 -   <https://transform.tools/>
 -   <https://codebeautify.org/>
+-   <https://remove.dog/tools/metadata-inspector>
 
 ## ONLINE TOOLS: VIDEOS
 
