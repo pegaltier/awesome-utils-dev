@@ -1905,6 +1905,7 @@
 -   <https://github.com/anthropics/dxt>
 -   <https://github.com/tobi/qmd>
 -   <https://github.com/firecrawl/firecrawl-mcp-server>
+-   <https://github.com/keenableai/keenable-mcp>
 
 ## LIB: BPE
 
