@@ -640,6 +640,7 @@
 ## TOOLS: WEB
 
 -   <https://github.com/huggingface/transformers.js-examples>
+-   <https://autocatsol.com/>
 
 ## TOOLS: CODING
 
