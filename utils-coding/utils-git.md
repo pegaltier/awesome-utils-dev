@@ -188,6 +188,7 @@
 -   <https://github.com/EddieHubCommunity/awesome-github-profiles>
 -   <https://github.com/abhisheknaiidu/awesome-github-profile-readme>
 -   <https://github.com/kautukkundan/Awesome-Profile-README-templates>
+  -   <https://github.com/autohorsetoplab/autohorse>
 
 ## MOST USED
 
