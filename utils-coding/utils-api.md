@@ -369,3 +369,4 @@
 -   <https://odds-api.io/>
 -   <https://api.carsxe.com/>
 -   <https://www.disneyapi.dev/>
+-   <https://muart.ai/>
