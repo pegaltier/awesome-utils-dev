@@ -1229,6 +1229,7 @@
 -   <https://www.magnific.com/>
 -   <https://www.visionstory.ai/>
 -   <https://dreamina.capcut.com/>
+-   <https://videotranslator.org/>
 
 ## TOOLS: VIDEO FACE
 
