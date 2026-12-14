@@ -222,6 +222,7 @@
 -   <https://github.com/ScelarOrg/Nodepod>
 -   <https://github.com/macaly/almostnode>
 -   <https://github.com/bluejs-team/Bluejs>
+-   <https://github.com/sproutboat/sproutd>
 -   <https://github.com/vercel-labs/scriptc>
 -   <https://github.com/lucid-softworks/lumen>
 -   <https://github.com/JetCrabCollab/JetCrab>
@@ -812,6 +813,7 @@
 -   <https://github.com/lirantal/nodejs-cli-apps-best-practices>
 -   <https://michael-kuehnel.de/tooling/2018/03/22/helpers-and-tips-for-npm-run-scripts.html>
 -   <https://github.com/wezterm/wezterm>
+-   <https://github.com/bloomberg/stricli>
 
 ## LIBS: INSTALL / COMPILE
 

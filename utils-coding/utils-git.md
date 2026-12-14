@@ -86,6 +86,7 @@
 -   <https://github.com/observing/pre-commit>
 -   <https://github.com/zricethezav/gitleaks>
 -   <https://github.com/bahmutov/npm-install>
+-   <https://github.com/stefanpenner/git-mq>
 -   <https://github.com/github/super-linter>
 -   <https://github.com/cocogitto/cocogitto>
 -   <https://github.com/asottile/all-repos>
@@ -98,8 +99,8 @@
 -   <https://github.com/eth0izzle/shhgit>
 -   <https://github.com/orhun/git-cliff>
 -   <https://github.com/loki-inu/relnote>
+-   <https://github.com/cribelo/cribelo>
 -   <https://github.com/typicode/husky>
--   <https://github.com/tobi/walgit>
 -   <https://github.com/Omibranch/gitty>
 -   <https://github.com/upptime/upptime>
 -   <https://github.com/typicode/husky>

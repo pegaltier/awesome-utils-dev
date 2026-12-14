@@ -12,6 +12,7 @@
 ## Open
 
 -   <https://github.com/lucid-softworks/browser>
+-   <https://github.com/tinybrowser-dev/tinybrowser>
 
 ## Make
 

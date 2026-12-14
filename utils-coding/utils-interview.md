@@ -12,3 +12,4 @@
 -   <https://github.com/learning-zone/css-interview-questions>
 -   <https://github.com/kamleshchandnani/awesome-interview-processes>
 -   <https://github.com/anfibiacreativa/levels-reference-for-fe-recruiting>
+-   <https://github.com/zostaff/quant-coding-interviews>

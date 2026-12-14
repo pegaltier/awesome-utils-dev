@@ -182,6 +182,8 @@
 -   <https://github.com/vigolium/vigolium>
 -   <https://github.com/dstotijn/hetty>
 -   <https://github.com/BaaRai/ARTEX>
+-   <https://github.com/N1nEmAn/sapper-v2>
+-   <https://github.com/moonD4rk/HackBrowserData>
 
 ## TOOLS: OSS: DEFENSIVE
 
@@ -238,6 +240,7 @@
 -   <https://github.com/D3Ext/WEF>
 -   <https://github.com/google/magika>
 -   <https://github.com/anonympins/fingerprint>
+-   <https://github.com/qybaihe/bla>
 
 ## UTILS
 

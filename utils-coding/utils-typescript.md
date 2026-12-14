@@ -336,6 +336,7 @@
 ## LIB: UI
 
 -   <https://github.com/tldraw/tldraw>
+-   <https://github.com/vercel-labs/tui>
 -   <https://github.com/shikijs/twoslash>
 -   <https://github.com/stefanseeger/ts-page-object>
 -   <https://github.com/vanilla-extract-css/vanilla-extract>
@@ -373,6 +374,7 @@
 -   <https://github.com/gigobyte/purify>
 -   <https://github.com/rametta/pratica>
 -   <https://github.com/Effect-TS/effect>
+-   <https://github.com/thexpert507/oofp>
 -   <https://github.com/gcanti/fp-ts-contrib>
 -   <https://github.com/antoine-coulon/effect-introduction>
 -   <https://github.com/seangwright/typescript-functional-extensions>

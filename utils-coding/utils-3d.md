@@ -4,6 +4,8 @@
 
 -   <https://github.com/blender/blender>
 -   <https://github.com/sengchor/kokraf>
+-   <https://github.com/wrong-nebula/tinyNeDO>
+-   <https://github.com/scottstts/NeDO-Web-Sim>
 
 ## TOOLS: AVATAR
 

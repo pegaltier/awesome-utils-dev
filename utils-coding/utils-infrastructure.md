@@ -226,6 +226,7 @@
 -   <https://github.com/manekinekko/awesome-devcontainers>
 -   <https://github.com/juicedata/juicefs>
 -   <https://github.com/bastillion-io/Bastillion>
+-   <https://github.com/tysonrm/just-run-it>
 
 ## TOOLS: PIPELINES / CODE QUALITY
 
@@ -271,6 +272,7 @@
 -   <https://github.com/keephq/keep>
 -   <https://github.com/TwiN/gatus>
 -   <https://github.com/fclairamb/solidping>
+-   <https://github.com/rustrak/rustrak>
 
 ## TOOLS: MONITORING: SASS
 
