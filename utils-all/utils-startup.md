@@ -44,6 +44,7 @@ https://jatins.gitlab.io/me/why-startup/
 -   <https://ideahunter.today/>
 -   <https://www.uniqueside.io/>
 -   <https://www.ideabrowser.com/>
+-   <https://startupperks.co/>
 
 ## Investor
 
