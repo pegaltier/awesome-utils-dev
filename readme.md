@@ -59,7 +59,6 @@
 
 ## Infrastructure
 
-- [StartupPerks](https://startupperks.co) - Verified directory of 3,156+ cloud, AI, GPU, and developer startup credit programs ([open 2027 CSV/JSON dataset](https://github.com/founden-bot/startup-credits-2027-dataset)).
 -   [Infrastructure](utils-coding/utils-infrastructure.md)
 -   [Kubernetes](utils-coding/utils-kubernetes.md)
 -   [Container](utils-coding/utils-container.md)
