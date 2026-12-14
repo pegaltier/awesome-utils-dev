@@ -365,6 +365,8 @@
 
 ## APIS: SERVICES
 
+-   [FairValid](https://fairvalid.com/help/api) - Verify supplied email addresses and bulk lists through a scoped-key REST API. Account required; 300 shared free credits monthly, with paid top-ups.
+
 -   <https://http.cat/>
 -   <https://odds-api.io/>
 -   <https://api.carsxe.com/>
