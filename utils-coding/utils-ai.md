@@ -1941,6 +1941,7 @@
 -   <https://github.com/tobi/qmd>
 -   <https://github.com/firecrawl/firecrawl-mcp-server>
 -   <https://github.com/openai/mcpfs>
+-   <https://github.com/swswordholy-tech/AgentsChat>
 
 ## LIB: BPE
 
