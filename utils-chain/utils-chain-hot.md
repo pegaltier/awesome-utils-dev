@@ -371,6 +371,8 @@ post-blockchain, data-centric, peer 2 peer, p2p apps, p2p hosting, dht, distribu
 -   <https://github.com/HabFract/backend>
 -   <https://github.com/nick-stebbings/holochain-react-scaffold-template>
 -   <https://github.com/DiogoRafaelAmadoAlmeida/velveteen-network>
+-   <https://github.com/DiogoRafaelAmadoAlmeida/Holochain-Cloud-happ>
+-   <https://github.com/tbonezx11-dev/hologate/>
 -   <https://github.com/Geoking2104/AInonymous>
 -   <https://holochain-ci.github.io/matrix/>
 -   <https://ad4m.dev/>
