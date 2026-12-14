@@ -490,6 +490,7 @@
 -   <https://smithery.ai/>
 -   <https://glama.ai/>
 -   <https://alexandria.firecrawl.dev/>
+-   <https://revenuescout.ai/product/agents>
 
 ## TOOLS: PROMPT
 
