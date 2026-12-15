@@ -144,6 +144,7 @@
 <p><a href="https://hunter.io">https://hunter.io</a><br>
 <a href="https://prospect.io">https://prospect.io</a><br>
 <a href="https://anygrowth.com/">https://anygrowth.com/</a><br>
+<a href="https://maxgrowth.ai/geo/">https://maxgrowth.ai/geo/</a> (MaxGrowth Answers — free 9-engine AI search visibility &amp; GEO audit)<br>
 <a href="https://www.datananas.com/fr/">https://www.datananas.com/fr/</a><br>
 <a href="https://github.com/carlsednaoui/ouibounce">https://github.com/carlsednaoui/ouibounce</a></p>
 <h3>GROW INFLUENCEUR</h3>
