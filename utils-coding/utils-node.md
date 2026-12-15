@@ -80,6 +80,8 @@
 
 -   [LIBS: CRON](#libs-cron)
 
+-   [LIBS: GPU](#libs-gpu)
+
 -   [LIBS: BULK](#libs-bulk)
 
 -   [LIBS: TESTING](#libs-testing-1)
@@ -642,8 +644,9 @@
 -   <https://github.com/breejs/bree>
 
 ## LIBS: GPU
--    <https://github.com/rapidsai/node>
--    <https://github.com/gpujs/gpu.js>  
+
+-   <https://github.com/rapidsai/node>
+-   <https://github.com/gpujs/gpu.js>  
 
 ## LIBS: BULK
 

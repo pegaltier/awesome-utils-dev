@@ -2,7 +2,7 @@
 
 ## TABLE OF CONTENTS
 
--   -   [WEBSITE](#website)
+-   [WEBSITE](#website)
 -   [OSS](#oss)
 
 ## WEBSITE

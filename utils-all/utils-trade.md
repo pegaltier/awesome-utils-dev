@@ -32,6 +32,8 @@
 
 -   [TOOLS: BACKTESTING](#tools-backtesting)
 
+-   [TOOLS: FORWARD](#tools-forward)
+
 -   [TOOLS: ONLINE](#tools-online)
 
 -   [TOOLS: SCREENING / NEWS](#tools-screening--news)
@@ -296,6 +298,7 @@
 -   <https://www.myfxbook.com/members/antojos>
 -   <https://tradingtact.com/books/>
 -   <https://blog-darwinex-com.cdn.ampproject.org/c/s/blog.darwinex.com/build-currency-portfolio-metatrader/amp/>
+-   <https://github.com/xingwudao/xquant-beginner>
 
 ## QUOTES
 
@@ -466,6 +469,7 @@
 -   <https://github.com/jensnesten/rust_bt>
 
 ## TOOLS: FORWARD
+
 -   <https://atsforwardtest.com/>
 
 ## TOOLS: ONLINE
@@ -507,6 +511,7 @@
 -   <https://www.tickertape.in/>
 -   <https://www.algofox.in/>
 -   <https://www.quantprogram.com/>
+-   <https://github.com/arimanyus/warrenduffer>
 
 ## TOOLS: ALERTS
 
@@ -1254,6 +1259,9 @@
 -   <https://github.com/ml4t/engineer/blob/443db5c2afe7fc0dfccfc5019cc8d2301763a314/docs%2Fuser-guide%2Fdiscovery.md>
 -   <https://github.com/mementum/backtrader>
 -   <https://github.com/vnpy/vnpy>
+-   <https://github.com/OpenByteInc/QuantDinger>
+-   <https://github.com/cuemacro/findatapy>
+-   <https://github.com/sofienkaabar/engineering-alpha-medium-resources>
 
 ### OSS: PYTHON: OCTOBOT
 
@@ -1280,6 +1288,7 @@
 -   <https://github.com/nautechsystems/nautilus_trader>
 -   <https://github.com/C9up/technical-indicators-wasm>
 -   <https://github.com/0x0077/ferrochart>
+-   <https://github.com/mirkovicdev/HFTENGINE>
 
 ## OSS: JAVA
 
@@ -1313,6 +1322,7 @@
 -   <https://github.com/iamping/us-rs-screener>
 -   <https://github.com/mnsrulz/mytradingview>
 -   <https://github.com/jovinjijo/se>
+-   <https://github.com/arimanyus/warrenduffer>
 
 ### OSS: JAVASCRIPT: HFT
 

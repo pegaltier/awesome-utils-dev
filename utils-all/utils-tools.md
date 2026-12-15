@@ -558,6 +558,7 @@
 -   <https://github.com/movie-web/movie-web>
 -   <https://github.com/Viren070/AIOStreams>
 -   <https://github.com/biolend83/tubehaus>
+-   <https://github.com/Minireel/HGhub>
 
 ## Social network
 

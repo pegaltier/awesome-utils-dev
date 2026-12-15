@@ -630,6 +630,7 @@
 -   <https://github.com/bytecodealliance/jco>
 -   <https://github.com/CanadaHonk/porffor>
 -   <https://github.com/bytecodealliance/endive>
+-   <https://github.com/pithings/unkernel>
 
 ## LIB: VALIDATION
 
@@ -1203,6 +1204,7 @@
 -   <https://github.com/d3fc/d3fc>
 -   <https://github.com/apexcharts/apexcharts.js>
 -   <https://github.com/Kanaries/graphic-walker>
+-   <https://github.com/javascriptdata/dnotebook>
 
 ## LIB: DATAVIZ / HEATMAP
 
@@ -1293,6 +1295,7 @@
 -   <https://github.com/bbc/peaks.js>
 -   <https://github.com/dgmjs/dgmjs>
 -   <https://github.com/Recappi/sdk>
+-   <https://github.com/spite/ccapture.js>
 
 ## LIB: 2D/3D/VR
 

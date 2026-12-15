@@ -23,7 +23,11 @@
 
 -   [LIB: DEVTOOLS: EXTRA](#lib-devtools-extra)
 
--   [LIB](#lib)
+-   [LIB: ALL](#lib-all)
+
+-   [LIB: LLM](#lib-llm)
+
+-   [LIB: GPU](#lib-gpu)
 
 -   [GPT](#gpt)
 

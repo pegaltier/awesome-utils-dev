@@ -60,6 +60,8 @@
 
 -   [TOOLS: CODING: OSS HARNESS](#tools-coding-oss-harness)
 
+-   [TOOLS: CODING: MULTI HARNESS](#tools-coding-multi-harness)
+
 -   [TOOLS: CODING: OSS DEBUG](#tools-coding-oss-debug)
 
 -   [TOOLS: CODING: OSS BACKEND](#tools-coding-oss-backend)
@@ -237,6 +239,8 @@
 -   [LIB: LLM](#lib-llm)
 
 -   [LIB: LLM: TELEMETRY / OBSERVABILITY / MONITOR / MANAGEMENT](#lib-llm-telemetry--observability--monitor--management)
+
+-   [LIB: LLM: LEARN](#lib-llm-learn)
 
 -   [LIB: DEEP LEARNING / NEURAL](#lib-deep-learning--neural)
 
@@ -822,6 +826,7 @@
 -   <https://github.com/interstellarninja/auto-hillclimb>
 
 ## TOOLS: CODING: MULTI HARNESS
+
 -   <https://github.com/Asymptote-Labs/agent-beacon>
 -   <https://github.com/dominikbraun/openlune>
 
@@ -862,6 +867,7 @@
 -   <https://github.com/CopilotKit/generative-ui-playground>
 -   <https://github.com/JCodesMore/ai-website-cloner-template>
 -   <https://github.com/taeold/eve-tui>
+-   <https://github.com/meta/astryx>
 
 ## TOOLS: CODING: OSS AGNOSTIC
 
@@ -1164,6 +1170,7 @@
 -   <https://github.com/docling-project/docling>
 -   <https://github.com/genspark-ai/genoffice>
 -   <https://github.com/simonliu-ai-product/open-doc>
+-   <https://github.com/haydenbleasel/blume>
 
 ## TOOLS: SANDBOXING / CONTAINER
 
@@ -1304,6 +1311,7 @@
 -   <https://github.com/xn1cklas/tokenlens>
 -   <https://github.com/alaa-eddine/tokenloom>
 -   <https://github.com/johannschopplich/toon>
+-   <https://github.com/erkamyaman/sleepytoken>
 
 ## TOOLS: HACKING / SECURITY
 
@@ -1328,6 +1336,8 @@
 -   <https://github.com/TauricResearch/TradingAgents>
 -   <https://github.com/hackingthemarkets/ai-hedge-fund>
 -   <https://github.com/tradingstrategy-ai/trading-strategy>
+-   <https://github.com/arimanyus/warrenduffer>
+-   <https://github.com/OpenByteInc/QuantDinger>
 
 ## TOOLS: VOICE / SPEECH
 
@@ -2146,6 +2156,7 @@
 -   <https://github.com/traceloop/openllmetry-js>
 
 ## LIB: LLM: LEARN
+
 -   <https://github.com/w3cj/how-llms-work>
 -   <https://github.com/luka0x12/Lyra>
 -   <https://github.com/facebookresearch/Mini-Frontier-Lab>
@@ -2182,6 +2193,7 @@
 -   <https://github.com/harbor-framework/harbor>
 -   <https://github.com/mendotaAI/nacra>
 -   <https://github.com/microsoft/EvalOpt>
+-   <https://github.com/vercel-labs/agent-eval>
 
 ## LIB: AUDIO / TTS / STT / VOICE
 
