@@ -1909,6 +1909,7 @@
 -   <https://github.com/riseandignite/mcp-shield>
 -   <https://github.com/microsoft/playwright-cli>
 -   <https://github.com/devlab-group/mcp-scanner>
+-   <https://github.com/YANW-RGB/game-server-ram-benchmarks>
 -   <https://github.com/exa-labs/exa-mcp-server>
 -   <https://github.com/openstudy-dev/OpenStudy>
 -   <https://github.com/sooperset/mcp-atlassian>
