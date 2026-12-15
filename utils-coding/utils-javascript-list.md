@@ -329,6 +329,7 @@
 -   <https://github.com/oxc-project/oxc>
 -   <https://github.com/guybedford/es-module-shims>
 -   <https://github.com/egoist/esbuild-register>
+-   <https://github.com/oxc-project/oxc-factory>
 
 ## FRAMEWORK: FRONTEND
 
@@ -679,6 +680,7 @@
 -   <https://github.com/mnasyrov/ditox>
 -   <https://github.com/radzserg/rsdi>
 -   <https://github.com/wessberg/DI>
+-   <https://github.com/webiny/di>
 
 ## LIB: LOCALE
 
@@ -1198,6 +1200,7 @@
 -   <https://github.com/LuxAlgo/Vela>
 -   <https://github.com/d3fc/d3fc>
 -   <https://github.com/apexcharts/apexcharts.js>
+-   <https://github.com/Kanaries/graphic-walker>
 
 ## LIB: DATAVIZ / HEATMAP
 

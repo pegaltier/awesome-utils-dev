@@ -367,6 +367,11 @@
 -   <https://epoch.ai/benchmarks>
 -   <https://artificialanalysis.ai/>
 -   <https://neutralityproject.org/>
+-   <https://github.com/facebookresearch/swe-sweep>
+-   <https://github.com/mll-lab-nu/embodied-olympics>
+-   <https://github.com/DriesSmit/ARC3-solution>
+-   <https://github.com/ycchen-tw/ARC-Forge-2026/blob/main/paper.pdf>
+-   <https://github.com/scaleapi/ai4sci-benchmark-public>
 
 ## PRIVATE
 
@@ -470,6 +475,8 @@
 -   <https://github.com/mokevnin/agentic-coding-design-patterns>
 -   <https://github.com/sickn33/agentic-awesome-skills>
 -   <https://github.com/awesome-dsh-plugin/awesome-dsh-plugin>
+-   <https://github.com/josephmisiti/awesome-machine-learning>
+-   <https://github.com/51bodila/all-uncensored-ai>
 
 ## TOOLS: HOST / NEOCLOUDS
 
@@ -790,6 +797,7 @@
 -   <https://github.com/lovablelabs/oj>
 -   <https://github.com/pierrecomputer/pierre>
 -   <https://github.com/webprodigies-org/flute>
+-   <https://github.com/olovalabs/shob>
 
 ## TOOLS: CODING: OSS HARNESS
 
@@ -809,9 +817,12 @@
 -   <https://github.com/PrimeIntellect-ai/prime-agent>
 -   <https://github.com/deepseek-ai/dsh-superagent-prototype>
 -   <https://github.com/anywhere-labs/deepseek-harness-desktop>
+-   <https://github.com/phuryn/mini-harness>
+-   <https://github.com/interstellarninja/auto-hillclimb>
 
 ## TOOLS: CODING: MULTI HARNESS
 -   <https://github.com/Asymptote-Labs/agent-beacon>
+-   <https://github.com/dominikbraun/openlune>
 
 ## TOOLS: CODING: OSS DEBUG
 
@@ -849,6 +860,7 @@
 -   <https://github.com/google-labs-code/stitch-sdk>
 -   <https://github.com/CopilotKit/generative-ui-playground>
 -   <https://github.com/JCodesMore/ai-website-cloner-template>
+-   <https://github.com/taeold/eve-tui>
 
 ## TOOLS: CODING: OSS AGNOSTIC
 
@@ -935,6 +947,7 @@
 
 -   <https://github.com/morluto/rea>
 -   <https://github.com/storytold/craft-anything>
+-   <https://github.com/sai2fast/zword>
 
 ## TOOLS: CODING: OSS OPTIMIZE PROMPT RULES / SKILLS
 
@@ -1022,6 +1035,9 @@
 -   <https://github.com/ZeroPointRepo/youtube-skills>
 -   <https://github.com/imxv/Pretty-mermaid-skills>
 -   <https://github.com/petergyang/no-ai-slop>
+-   <https://gist.github.com/dim-pan/9a4a814d0b1b6c1827d624901be10cd0>
+-   <https://github.com/janestreet/agent_skills/blob/master/socratic-tutor%2FSKILL.md>
+-   <https://github.com/google-gemini/demolab>
 
 ## TOOLS: CODING: OSS BACKGROUND
 
@@ -1062,6 +1078,7 @@
 -   <https://github.com/Engineering4AI/awesome-spec-driven-development>
 -   <https://gist.github.com/dollspace-gay/d8d3bc3ecf4188df049d7a4726bb2a00>
 -   <https://github.blog/ai-and-ml/generative-ai/spec-driven-development-using-markdown-as-a-programming-language-when-building-with-ai/>
+-   <https://github.com/warpdotdev/open-factory-spec>
 
 ## TOOLS: CODING: OSS CODE REVIEW
 
@@ -1166,6 +1183,9 @@
 -   <https://github.com/opensandbox-group/OpenSandbox>
 -   <https://github.com/DeepBlueDynamics/codex-container>
 -   <https://github.com/tizkovatereza/awesome-ai-sandboxes>
+-   <https://github.com/agent0ai/tuxee>
+-   <https://github.com/Drums-Labs/drumsd>
+-   <https://github.com/strands-agents/box>
 
 ## TOOLS: CLOUD RUN
 
@@ -1229,6 +1249,7 @@
 -   <https://www.magnific.com/>
 -   <https://www.visionstory.ai/>
 -   <https://dreamina.capcut.com/>
+-   <https://videotranslator.org/>
 
 ## TOOLS: VIDEO FACE
 
@@ -1429,6 +1450,7 @@
 -   <https://github.com/ggml-org/llama.cpp/blob/master/docs%2Fdocker.md>
 -   <https://github.com/cactus-compute/cactus-hybrid>
 -   <https://github.com/Niko1221/Strata>
+-   <https://github.com/pmndre/ping>
 
 ## TOOLS: BROWSER / LOCAL
 
@@ -1514,11 +1536,20 @@
 -   <https://github.com/microsoft/ML-For-Beginners>
 -   <https://github.com/eriklindernoren/ML-From-Scratch>
 -   <https://mleasylearning.com/en/>
+-   <https://github.com/PriorLabs/TabPFN>
+-   <https://github.com/PriorLabs/autofit>
+-   <https://github.com/google/or-tools>
+-   <https://github.com/morganstanley/MSML>
 
 ## LIB: REINFORCEMENT LEARNING / RL
 
 -   <https://github.com/rafa2000/Top-Reinforcement-Learning>
 -   <https://medium.com/@marek.michalik/reinforcement-learning-from-scratch-09312c6c0999>
+-   <https://github.com/StoneT2000/rl-ts>
+-   <https://github.com/Ishan8840/tiny-dreamer>
+-   <https://github.com/noahgsolomon/PPO-Bunny>
+-   <https://github.com/SJCaldwell/rlvr-single-turn-lab>
+-   <https://github.com/huggingface/Repo2RLEnv>
 
 ## LIB: STRUCTURED OUTPUT
 
@@ -1591,6 +1622,7 @@
 ## LIB: GENETIC
 
 -   <https://github.com/codelion/openevolve>
+-   <https://github.com/facebookresearch/nevergrad>
 
 ## LIB: COMPANION
 
@@ -1646,6 +1678,7 @@
 -   <https://github.com/0xNyk/council-of-high-intelligence>
 -   <https://github.com/vercel-labs/personal-agent-template>
 -   <https://github.com/yosietserga/multi-llm-agent-orchestrator>
+-   <https://github.com/y5ez3g/facadecode>
 
 ## LIB: AGENTIC DEV TOOLS
 
@@ -1815,6 +1848,7 @@
 -   <https://github.com/circlemind-ai/fast-graphrag>
 -   <https://github.com/FareedKhan-dev/all-rag-techniques>
 -   <https://github.com/vercel-labs/knowledge-agent-template>
+-   <https://github.com/VectifyAI/PageIndex>
 
 ## LIB: CONTEXT ENGINERRING / RETRIEVAL / KNOWLEDGE GRAPH
 
@@ -1874,6 +1908,7 @@
 -   <https://github.com/datalayer/agent-runtimes>
 -   <https://github.com/riseandignite/mcp-shield>
 -   <https://github.com/microsoft/playwright-cli>
+-   <https://github.com/devlab-group/mcp-scanner>
 -   <https://github.com/exa-labs/exa-mcp-server>
 -   <https://github.com/openstudy-dev/OpenStudy>
 -   <https://github.com/sooperset/mcp-atlassian>
@@ -1905,6 +1940,7 @@
 -   <https://github.com/anthropics/dxt>
 -   <https://github.com/tobi/qmd>
 -   <https://github.com/firecrawl/firecrawl-mcp-server>
+-   <https://github.com/openai/mcpfs>
 -   <https://github.com/keenableai/keenable-mcp>
 
 ## LIB: BPE
@@ -1914,6 +1950,7 @@
 ## LIB: FINETUNE
 
 -   <https://github.com/unslothai/unsloth>
+-   <https://github.com/bitsandbytes-foundation/bitsandbytes>
 
 ## LIB: GPT
 
@@ -1974,6 +2011,10 @@
 -   <https://github.com/huggingface/lerobot>
 -   <https://github.com/pollen-robotics/microduck>
 -   <https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3>
+-   <https://github.com/mathworks-robotics/awesome-matlab-robotics>
+-   <https://github.com/FaBoAI>
+-   <https://github.com/MAGICLAB-NUS/RoboMoCap>
+-   <https://github.com/leggedrobotics/robotic_world_model>
 
 ## LIB: CHATBOT
 
@@ -2001,6 +2042,7 @@
 -   <https://github.com/sgl-project/sglang>
 -   <https://github.com/opencv/opencv/wiki/OpenCV-5>
 -   <https://github.com/MiniAiLive/Android-FaceRecognition>
+-   <https://github.com/seeARMS/keystone>
 
 ## LIB: TLM / TIMESERIES
 
@@ -2089,6 +2131,7 @@
 -   <https://github.com/simonw/llm>
 -   <https://github.com/getzep/zep>
 -   <https://github.com/01-ai/Yi>
+-   <https://github.com/mbzuai-oryx/LoopedWSP>
 
 ## LIB: LLM: TELEMETRY / OBSERVABILITY / MONITOR / MANAGEMENT
 
@@ -2100,6 +2143,8 @@
 
 ## LIB: LLM: LEARN
 -   <https://github.com/w3cj/how-llms-work>
+-   <https://github.com/luka0x12/Lyra>
+-   <https://github.com/facebookresearch/Mini-Frontier-Lab>
 
 ## LIB: DEEP LEARNING / NEURAL
 
@@ -2108,11 +2153,18 @@
 -   <https://github.com/tinygrad/tinygrad>
 -   <https://github.com/karpathy/micrograd>
 -   <https://github.com/microsoft/DeepSpeed>
+-   <https://github.com/explosion/thinc>
 
 ## LIB: INFERENCE
 
 -   <https://github.com/trymirai/uzu>
 -   <https://github.com/intel/ipex-llm>
+-   <https://github.com/microsoft/BitNet>
+-   <https://github.com/alesha-pro/llm.asm>
+-   <https://github.com/alesha-pro>
+-   <https://github.com/hyperionaidev/smol-metal>
+-   <https://github.com/flufy3d/TritFabric>
+-   <https://github.com/Helldez/BigMoeOnEdge>
 
 ## LIB: EVALS
 
@@ -2124,6 +2176,8 @@
 -   <https://github.com/confident-ai/deepeval>
 -   <https://github.com/getsentry/vitest-evals>
 -   <https://github.com/harbor-framework/harbor>
+-   <https://github.com/mendotaAI/nacra>
+-   <https://github.com/microsoft/EvalOpt>
 
 ## LIB: AUDIO / TTS / STT / VOICE
 
@@ -2183,6 +2237,7 @@
 -   <https://tts.lobehub.com/>
 -   <https://inworld.ai/>
 -   <https://ttsmp3.com/>
+-   <https://github.com/OpenBMB/VoxCPM>
 
 ## LIB: AUDIO / TRANSCRIPT
 
@@ -2367,6 +2422,7 @@
 -   <https://github.com/kiri-art/stable-diffusion-react-nextjs-mui-pwa>
 -   <https://vcai.mpi-inf.mpg.de/projects/DragGAN/>
 -   <https://github.com/magic-research/magic-animate>
+-   <https://github.com/QwenLM/Qwen-SVG>
 
 ## LIB: TRAIN
 
@@ -2374,6 +2430,7 @@
 -   <https://github.com/karpathy/nanochat>
 -   <https://github.com/mindverse/Second-Me>
 -   <https://github.com/openai/parameter-golf>
+-   <https://github.com/voided-org/deepkit-ml>
 
 ## LIB: ORCHESTRATION / ZERO HUMAN
 
@@ -2402,11 +2459,13 @@
 
 -   <https://github.com/microsoft/data-formulator>
 -   <https://github.com/microsoft/flint-chart>
+-   <https://github.com/d3xvn/loupe>
 
 ## LIB: PREDICTION
 
 -   <https://github.com/unit8co/darts>
 -   <https://github.com/aziztitu/football-match-predictor>
+-   <https://github.com/NVIDIA/kumo-engine>
 
 ## LIB: TENSORFLOW
 
@@ -2477,6 +2536,8 @@
 -   <https://github.com/vibheksoni/stealth-browser-mcp>
 -   <https://github.com/browser-use/browser-harness-js>
 -   <https://github.com/tomayac/built-in-ai-task-apis-polyfill>
+-   <https://github.com/agent-labs-dev/fastbrowse>
+-   <https://github.com/browser-use/ui-harness>
 
 ## LIB: INTERACT
 

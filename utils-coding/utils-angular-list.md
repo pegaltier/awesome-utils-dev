@@ -2035,6 +2035,7 @@ Learn the best way to make your objects immutable.
 -   <https://github.com/pahen/madge>
 -   <https://github.com/rome/tools>
 -   <https://www.hawkeyeapp.dev/>
+-   <https://github.com/pangular-inspector/devtools>
 
 ## ECOSYSTEM: LIB: LAZY
 

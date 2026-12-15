@@ -271,6 +271,7 @@
 -   <https://ai4finance.org/>
 -   <https://www.quantframe.io/>
 -   <https://www.cqfinstitute.org/>
+-   <https://github.com/MarchesiQuant/Quantitative-Finance-Course>
 
 ## BLOG / FORUM
 
@@ -914,6 +915,7 @@
 -   <https://github.com/ArunKBhaskar/PineScript>
 -   <https://github.com/CryptoMF/frostybot-js>
 -   <https://github.com/germangar/whook>
+-   <https://github.com/ChartsLector/TV-Indicators/tree/main>
 
 ### OSS: TRADINGVIEW: CODING TUTO
 
@@ -925,6 +927,7 @@
 -   <https://github.com/YannickKae>
 -   <https://github.com/jbogocz>
 -   <https://github.com/yllvar>
+-   <https://github.com/idatsy>
 
 ### OSS: QUALITY
 
@@ -962,6 +965,7 @@
 -   <https://github.com/stefan-jansen/machine-learning-for-trading>
 -   <https://github.com/grananqvist/Awesome-Quant-Machine-Learning-Trading>
 -   <https://github.com/learn-crypto-trading/learn-crypto-trading.github.io>
+-   <https://github.com/RitOnchain/awesome-claude-trading>
 
 ### OSS: ALL
 
@@ -987,6 +991,9 @@
 -   <https://github.com/0xDub/figgie-auto>
 -   <https://github.com/we-promise/sure>
 -   <https://github.com/NoFxAiOS/nofx>
+-   <https://github.com/zadescoxp/order-flow-screener>
+-   <https://github.com/polishquant/pq-journal>
+-   <https://github.com/monad-xyz/monte>
 
 ### OSS: STRATEGY
 
@@ -1091,6 +1098,7 @@
 -   <https://github.com/stellar/kelp>
 -   <https://github.com/hackingthemarkets>
 -   <https://github.com/0xwhrari/SNIPE>
+-   <https://github.com/enarjord/passivbot>
 
 ### OSS: OPENCLAW LIKE
 
@@ -1102,6 +1110,7 @@
 -   <https://github.com/javifalces/HFTFramework>
 -   <https://github.com/Crypto-toolbox/HFT-Orderbook>
 -   <https://github.com/fedecaccia/avellaneda-stoikov>
+-   <https://github.com/e-yang6/jensen-street>
 
 ### OSS: PYTHON
 
@@ -1230,6 +1239,16 @@
 -   <https://www.quantstart.com/articles/market-regime-detection-using-hidden-markov-models-in-qstrader/>
 -   <https://pyquantnews.com/backtest-powerful-intraday-trading-strategies/>
 -   <https://github.com/Rockyzsu/stock>
+-   <https://github.com/51bodila/quant-trading-math>
+-   <https://github.com/QuantJourneyOrg/quantjourney-bt>
+-   <https://github.com/Limex-com/ziplime>
+-   <https://github.com/ml4t/data/blob/04531dc1e287073e409fa2d74a8b74d32407d2b8/docs%2Fuser-guide%2Fincremental-updates.md>
+-   <https://github.com/fja05680/sp500>
+-   <https://github.com/ml4t/engineer/blob/443db5c2afe7fc0dfccfc5019cc8d2301763a314/docs%2Fuser-guide%2Ffractional-differencing.md>
+-   <https://github.com/ml4t/diagnostic>
+-   <https://github.com/ml4t/engineer/blob/443db5c2afe7fc0dfccfc5019cc8d2301763a314/docs%2Fuser-guide%2Fdiscovery.md>
+-   <https://github.com/mementum/backtrader>
+-   <https://github.com/vnpy/vnpy>
 
 ### OSS: PYTHON: OCTOBOT
 
@@ -1255,6 +1274,7 @@
 -   <https://github.com/kanekoshoyu/kucoin_arbitrage>
 -   <https://github.com/nautechsystems/nautilus_trader>
 -   <https://github.com/C9up/technical-indicators-wasm>
+-   <https://github.com/0x0077/ferrochart>
 
 ## OSS: JAVA
 
@@ -1438,6 +1458,7 @@
 -   <https://github.com/folknor/pine-tools>
 -   <https://github.com/nullarch/resin>
 -   <https://github.com/heyphat/piner>
+-   <https://github.com/QuantPad/pine-runner>
 
 ### OSS: JAVASCRIPT: OPTIMIZE
 
@@ -1581,6 +1602,8 @@
 -   <https://github.com/jason8745/llm-agent-trader>
 -   <https://github.com/Novals83/5min-btc-polymarket>
 -   <https://github.com/ZhuLinsen/alphasift>
+-   <https://github.com/zadescoxp/calibrain-harness>
+-   <https://github.com/stefan-jansen/machine-learning-for-trading/blob/62d73cb2a5e5bf1173a2dae0d700bb27c174e7b8/05_synthetic_data%2F02_tailgan_tail_risk.ipynb>
 
 ## OSS: AI / RL / DRL / REINFORCEMENT LEARNING
 
@@ -1592,6 +1615,7 @@
 -   <https://github.com/One-to-1/stocktrading-with-reinforcement-learning>
 -   <https://github.com/theanh97/Deep-Reinforcement-Learning-with-Stock-Trading>
 -   <https://github.com/financialcomputingucl/drl_for_active_high_frequency_trading>
+-   <https://github.com/stefan-jansen/machine-learning-for-trading/blob/62d73cb2a5e5bf1173a2dae0d700bb27c174e7b8/21_rl_execution_hedging%2F06_inverse_reinforcement_learning.ipynb>
 
 ## OSS: TOPICS
 

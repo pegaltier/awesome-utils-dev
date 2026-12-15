@@ -134,6 +134,10 @@ pip -V
 -   <https://github.com/threestudio-project/threestudio>
 -   <https://github.com/krypton-byte/neonize>
 
+## LIB: LLM
+
+-   <https://github.com/avbiswas/fast-rlm>
+
 ## LIB: GPU
 
 -   <https://github.com/cupy/cupy>

@@ -34,6 +34,8 @@
 -   <https://github.com/infinyon/node-bindgen>
 -   <https://github.com/railwayapp/nixpacks>
 -   <https://github.com/indexable-inc/blaze>
+-   <https://github.com/erkamyaman/rust-anything>
+-   <https://github.com/agnogad/ohmyrust>
 
 ## COURSES
 
@@ -43,6 +45,8 @@
 ## SOFT
 
 -   <https://github.com/rustdesk/rustdesk>
+-   <https://github.com/l0ng-ai/openidea>
+-   <https://github.com/rokartur/rscode>
 
 ## PEOPLE
 

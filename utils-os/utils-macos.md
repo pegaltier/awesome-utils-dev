@@ -93,6 +93,7 @@
 -   <https://apps.apple.com/us/app/magnet/id441258766?mt=12>
 -   <https://github.com/Kruszoneq/macUSB>
 -   <https://github.com/conrader/plainsay>
+-   <https://github.com/Cam396/ProjectMalum>
 
 ## ARTIFICIAL INTELLIGENCE
 

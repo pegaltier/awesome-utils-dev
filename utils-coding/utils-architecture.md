@@ -44,6 +44,7 @@
 
 -   <https://github.com/likec4/likec4>
 -   <https://github.com/zemlyansky/archbird>
+-   <https://github.com/haydenschmitty/floorplan>
 
 ## DDD / CQRS
 
