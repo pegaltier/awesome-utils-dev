@@ -295,6 +295,7 @@
 -   <https://github.com/zen-browser/desktop>
 -   <https://github.com/brave/brave-browser>
 -   <https://github.com/glide-browser/glide>
+-   <https://github.com/joenayer/computer-use-mini> (Single Rust binary MCP server + Chrome MV3 extension for signed-in Chrome, PTY, files, and optional desktop automation)
 
 ## OSS: SYSTEM
 
