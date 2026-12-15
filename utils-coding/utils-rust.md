@@ -89,6 +89,7 @@
 -   <https://github.com/trailbaseio/trailbase>
 -   <https://github.com/HibiscusConsulting/nectar-lang>
 -   <https://github.com/tokio-rs/topcoat>
+-   <https://github.com/anomalyco/rune>
 
 ## LIB: API
 

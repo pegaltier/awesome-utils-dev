@@ -966,6 +966,7 @@
 -   <https://github.com/Giskard-AI/giskard-oss>
 -   <https://github.com/Evol-ai/SkillCompass>
 -   <https://github.com/sx4im/skillcheck>
+-   <https://github.com/vercel-labs/agent-eval>
 
 ## TOOLS: CODING: OSS SKILLS DESIGN
 
@@ -1096,6 +1097,7 @@
 -   <https://github.com/topics/autonomous-agents?l=typescript>
 -   <https://github.com/NikitaDmitrieff/auto-co-meta>
 -   <https://github.com/ruvnet/ruflo>
+-   <https://github.com/erkamyaman/sleepytoken>
 
 ## TOOLS: CODING: OSS HOST
 
@@ -1188,6 +1190,7 @@
 -   <https://github.com/agent0ai/tuxee>
 -   <https://github.com/Drums-Labs/drumsd>
 -   <https://github.com/strands-agents/box>
+-   <https://github.com/boxlite-ai/boxlite>
 
 ## TOOLS: CLOUD RUN
 

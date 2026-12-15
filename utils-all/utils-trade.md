@@ -272,6 +272,7 @@
 -   <https://www.quantframe.io/>
 -   <https://www.cqfinstitute.org/>
 -   <https://github.com/MarchesiQuant/Quantitative-Finance-Course>
+-   <https://github.com/xingwudao/xquant-beginner>
 
 ## BLOG / FORUM
 
@@ -378,6 +379,7 @@
 -   <https://github.com/DevOpsLP/Historical-data-fetcher/tree/main>
 -   <https://github.com/public-apis/public-apis?tab=readme-ov-file#finance>
 -   <https://github.com/chengzuopeng/stock-sdk>
+-   <https://github.com/cuemacro/findatapy>
 
 ## QUOTES: LIVE
 
@@ -1005,6 +1007,7 @@
 -   <https://github.com/sofienkaabar/The-Book-of-Trading-Strategies>
 -   <https://github.com/KidQuant/Pairs-Trading-With-Python>
 -   <https://github.com/Lucas-Joly-GH/trends-research>
+-   <https://github.com/sofienkaabar/engineering-alpha-medium-resources>
 
 ### OSS: EXECUTE
 
@@ -1111,6 +1114,7 @@
 -   <https://github.com/Crypto-toolbox/HFT-Orderbook>
 -   <https://github.com/fedecaccia/avellaneda-stoikov>
 -   <https://github.com/e-yang6/jensen-street>
+-   <https://github.com/mirkovicdev/HFTENGINE>
 
 ### OSS: PYTHON
 
@@ -1287,6 +1291,7 @@
 -   <https://github.com/JKorf/Mexc.Net>
 -   <https://github.com/Apress/testing-and-tuning-market-trading-systems>
 -   <https://github.com/pierridotite/stonks-dashboard>
+-   <https://github.com/facioquo/stock-indicators-dotnet>
 
 ### OSS: JAVASCRIPT: TERMINAL
 
@@ -1391,6 +1396,7 @@
 -   <https://medium.com/@ashleydavis75/backtesting-trading-strategies-with-javascript-73233524ecda>
 -   <https://eodhd.com/financial-academy/backtesting-strategies-examples/backtesting-trading-strategies-with-javascript/>
 -   <https://eodhistoricaldata.com/financial-academy/backtesting-strategies-examples/backtesting-trading-strategies-with-javascript/>
+-   <https://github.com/DresdenGman/EPSILON-trading-simulator>
 
 ### OSS: JAVASCRIPT: TRADES ONLY
 
@@ -1605,6 +1611,8 @@
 -   <https://github.com/ZhuLinsen/alphasift>
 -   <https://github.com/zadescoxp/calibrain-harness>
 -   <https://github.com/stefan-jansen/machine-learning-for-trading/blob/62d73cb2a5e5bf1173a2dae0d700bb27c174e7b8/05_synthetic_data%2F02_tailgan_tail_risk.ipynb>
+-   <https://github.com/OpenByteInc/QuantDinger>
+-   <https://github.com/arimanyus/warrenduffer>
 
 ## OSS: AI / RL / DRL / REINFORCEMENT LEARNING
 

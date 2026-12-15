@@ -21,6 +21,7 @@
 -   <https://webtorrent.io/desktop/>
 -   <https://github.com/Viren070/AIOStreams>
 -   <https://github.com/webtorrent/webtorrent>
+-   <https://github.com/Minireel/HGhub>
 
 ## VPN
 

@@ -162,6 +162,7 @@
 -   <https://github.com/alchemy-run/alchemy>
 -   <https://github.com/open-constructs/cdk-terrain>
 -   <https://github.com/devopness/devopness>
+-   <https://github.com/nickel-lang/nickel>
 
 ## TOOLS
 

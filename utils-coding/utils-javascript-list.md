@@ -322,6 +322,7 @@
 -   <https://github.com/AykutSarac/jsoncrack.com>
 -   <https://github.com/lirantal/is-website-vulnerable>
 -   <https://github.com/Hopding/js-visualizer-9000-client>
+-   <https://github.com/javascriptdata/dnotebook>
 
 ## TOOLS: BUILD
 
@@ -453,6 +454,7 @@
 -   <https://github.com/alovajs/alova>
 -   <https://github.com/axios/axios>
 -   <https://github.com/unjs/ofetch>
+-   <https://github.com/JustinBeckwith/retry-axios>
 
 ## LIB: HTTP OTHERS
 
@@ -1794,6 +1796,7 @@
 -   <https://github.com/nocode-js/mini-canvas-editori>
 -   <https://joshbradley.me/object-collisions-with-canvas/>
 -   <https://github.com/shuding/apple-pencil-safari-api-test>
+-   <https://github.com/spite/ccapture.js>
 
 ## CANVAS / EXAMPLE
 
