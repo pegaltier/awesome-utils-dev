@@ -1185,6 +1185,7 @@
 -   <https://github.com/kelvinau/crypto-arbitrage>
 -   <https://github.com/edeng23/binance-trade-bot>
 -   <https://github.com/devfinwiz/Fin-Maestro-Web>
+-   <https://github.com/ValueRaider/yfinance-cache>
 -   <https://github.com/hsliuping/TradingAgents-CN>
 -   <https://github.com/robcarver17/pysystemtrade> \*
 -   <https://github.com/CryptoSignal/Crypto-Signal> \*

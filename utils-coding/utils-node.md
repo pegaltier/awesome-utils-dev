@@ -215,6 +215,7 @@
 -   <https://github.com/nodejs/node>
 -   <https://github.com/oven-sh/bun>
 -   <https://github.com/6over3/hako>
+-   <https://github.com/typenoon/tsn>
 -   <https://github.com/PerryTS/perry>
 -   <https://github.com/denoland/deno>
 -   <https://github.com/elide-dev/elide>
