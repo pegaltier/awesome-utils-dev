@@ -621,6 +621,7 @@
 ## TOOLS: SUMMARY / ORGANIZE
 
 -   <https://notebooklm.google/>
+-   <https://github.com/0xff-ai/ael>
 -   <https://github.com/marcj/papernews>
 -   <https://github.com/lfnovo/open-notebook>
 -   <https://github.com/screenpipe/screenpipe>
@@ -1046,6 +1047,7 @@
 ## TOOLS: CODING: OSS SPEC SDD / SPDD / FACTORY
 
 -   <https://github.com/mutagent-io>
+-   <https://github.com/0xff-ai/ael>
 -   <https://github.com/specui/specui>
 -   <https://github.com/fabro-sh/fabro>
 -   <https://github.com/gotalab/cc-sdd>
