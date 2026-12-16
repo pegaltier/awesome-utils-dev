@@ -49,3 +49,4 @@
 -   <https://pumpdev.io/>
 -   <https://solana.fm/>
 -   <https://shyft.to/>
+-   <https://autocatsol.com/scan>
