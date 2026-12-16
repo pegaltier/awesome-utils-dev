@@ -119,6 +119,7 @@
 -   <https://nutilz.com/>
 -   <https://jsonic.io>
 -   <https://cv.cm/en/>
+-   <https://panetool.com/>
 
 ## ONLINE TOOLS: DEV
 
