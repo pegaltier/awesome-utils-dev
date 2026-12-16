@@ -11,3 +11,4 @@ Generate documentation from markdown files.
 -   <https://github.com/fuma-nama/fumadocs>
 -   <https://github.com/backstage/backstage>
 -   <https://github.com/rakheOmar/Markdrop>
+-   <https://github.com/haydenbleasel/blume>

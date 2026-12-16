@@ -32,6 +32,8 @@
 
 -   [TOOLS: BACKTESTING](#tools-backtesting)
 
+-   [TOOLS: FORWARD](#tools-forward)
+
 -   [TOOLS: ONLINE](#tools-online)
 
 -   [TOOLS: SCREENING / NEWS](#tools-screening--news)
@@ -271,6 +273,8 @@
 -   <https://ai4finance.org/>
 -   <https://www.quantframe.io/>
 -   <https://www.cqfinstitute.org/>
+-   <https://github.com/MarchesiQuant/Quantitative-Finance-Course>
+-   <https://github.com/xingwudao/xquant-beginner>
 
 ## BLOG / FORUM
 
@@ -294,6 +298,7 @@
 -   <https://www.myfxbook.com/members/antojos>
 -   <https://tradingtact.com/books/>
 -   <https://blog-darwinex-com.cdn.ampproject.org/c/s/blog.darwinex.com/build-currency-portfolio-metatrader/amp/>
+-   <https://github.com/xingwudao/xquant-beginner>
 
 ## QUOTES
 
@@ -377,6 +382,7 @@
 -   <https://github.com/DevOpsLP/Historical-data-fetcher/tree/main>
 -   <https://github.com/public-apis/public-apis?tab=readme-ov-file#finance>
 -   <https://github.com/chengzuopeng/stock-sdk>
+-   <https://github.com/cuemacro/findatapy>
 
 ## QUOTES: LIVE
 
@@ -463,6 +469,7 @@
 -   <https://github.com/jensnesten/rust_bt>
 
 ## TOOLS: FORWARD
+
 -   <https://atsforwardtest.com/>
 
 ## TOOLS: ONLINE
@@ -504,6 +511,7 @@
 -   <https://www.tickertape.in/>
 -   <https://www.algofox.in/>
 -   <https://www.quantprogram.com/>
+-   <https://github.com/arimanyus/warrenduffer>
 
 ## TOOLS: ALERTS
 
@@ -914,6 +922,7 @@
 -   <https://github.com/ArunKBhaskar/PineScript>
 -   <https://github.com/CryptoMF/frostybot-js>
 -   <https://github.com/germangar/whook>
+-   <https://github.com/ChartsLector/TV-Indicators/tree/main>
 
 ### OSS: TRADINGVIEW: CODING TUTO
 
@@ -925,6 +934,7 @@
 -   <https://github.com/YannickKae>
 -   <https://github.com/jbogocz>
 -   <https://github.com/yllvar>
+-   <https://github.com/idatsy>
 
 ### OSS: QUALITY
 
@@ -962,6 +972,7 @@
 -   <https://github.com/stefan-jansen/machine-learning-for-trading>
 -   <https://github.com/grananqvist/Awesome-Quant-Machine-Learning-Trading>
 -   <https://github.com/learn-crypto-trading/learn-crypto-trading.github.io>
+-   <https://github.com/RitOnchain/awesome-claude-trading>
 
 ### OSS: ALL
 
@@ -987,6 +998,9 @@
 -   <https://github.com/0xDub/figgie-auto>
 -   <https://github.com/we-promise/sure>
 -   <https://github.com/NoFxAiOS/nofx>
+-   <https://github.com/zadescoxp/order-flow-screener>
+-   <https://github.com/polishquant/pq-journal>
+-   <https://github.com/monad-xyz/monte>
 
 ### OSS: STRATEGY
 
@@ -998,6 +1012,7 @@
 -   <https://github.com/sofienkaabar/The-Book-of-Trading-Strategies>
 -   <https://github.com/KidQuant/Pairs-Trading-With-Python>
 -   <https://github.com/Lucas-Joly-GH/trends-research>
+-   <https://github.com/sofienkaabar/engineering-alpha-medium-resources>
 
 ### OSS: EXECUTE
 
@@ -1091,6 +1106,7 @@
 -   <https://github.com/stellar/kelp>
 -   <https://github.com/hackingthemarkets>
 -   <https://github.com/0xwhrari/SNIPE>
+-   <https://github.com/enarjord/passivbot>
 
 ### OSS: OPENCLAW LIKE
 
@@ -1102,6 +1118,8 @@
 -   <https://github.com/javifalces/HFTFramework>
 -   <https://github.com/Crypto-toolbox/HFT-Orderbook>
 -   <https://github.com/fedecaccia/avellaneda-stoikov>
+-   <https://github.com/e-yang6/jensen-street>
+-   <https://github.com/mirkovicdev/HFTENGINE>
 
 ### OSS: PYTHON
 
@@ -1176,6 +1194,7 @@
 -   <https://github.com/kelvinau/crypto-arbitrage>
 -   <https://github.com/edeng23/binance-trade-bot>
 -   <https://github.com/devfinwiz/Fin-Maestro-Web>
+-   <https://github.com/ValueRaider/yfinance-cache>
 -   <https://github.com/hsliuping/TradingAgents-CN>
 -   <https://github.com/robcarver17/pysystemtrade> \*
 -   <https://github.com/CryptoSignal/Crypto-Signal> \*
@@ -1230,6 +1249,19 @@
 -   <https://www.quantstart.com/articles/market-regime-detection-using-hidden-markov-models-in-qstrader/>
 -   <https://pyquantnews.com/backtest-powerful-intraday-trading-strategies/>
 -   <https://github.com/Rockyzsu/stock>
+-   <https://github.com/51bodila/quant-trading-math>
+-   <https://github.com/QuantJourneyOrg/quantjourney-bt>
+-   <https://github.com/Limex-com/ziplime>
+-   <https://github.com/ml4t/data/blob/04531dc1e287073e409fa2d74a8b74d32407d2b8/docs%2Fuser-guide%2Fincremental-updates.md>
+-   <https://github.com/fja05680/sp500>
+-   <https://github.com/ml4t/engineer/blob/443db5c2afe7fc0dfccfc5019cc8d2301763a314/docs%2Fuser-guide%2Ffractional-differencing.md>
+-   <https://github.com/ml4t/diagnostic>
+-   <https://github.com/ml4t/engineer/blob/443db5c2afe7fc0dfccfc5019cc8d2301763a314/docs%2Fuser-guide%2Fdiscovery.md>
+-   <https://github.com/mementum/backtrader>
+-   <https://github.com/vnpy/vnpy>
+-   <https://github.com/OpenByteInc/QuantDinger>
+-   <https://github.com/cuemacro/findatapy>
+-   <https://github.com/sofienkaabar/engineering-alpha-medium-resources>
 
 ### OSS: PYTHON: OCTOBOT
 
@@ -1255,6 +1287,8 @@
 -   <https://github.com/kanekoshoyu/kucoin_arbitrage>
 -   <https://github.com/nautechsystems/nautilus_trader>
 -   <https://github.com/C9up/technical-indicators-wasm>
+-   <https://github.com/0x0077/ferrochart>
+-   <https://github.com/mirkovicdev/HFTENGINE>
 
 ## OSS: JAVA
 
@@ -1266,6 +1300,7 @@
 -   <https://github.com/JKorf/Mexc.Net>
 -   <https://github.com/Apress/testing-and-tuning-market-trading-systems>
 -   <https://github.com/pierridotite/stonks-dashboard>
+-   <https://github.com/facioquo/stock-indicators-dotnet>
 
 ### OSS: JAVASCRIPT: TERMINAL
 
@@ -1287,6 +1322,7 @@
 -   <https://github.com/iamping/us-rs-screener>
 -   <https://github.com/mnsrulz/mytradingview>
 -   <https://github.com/jovinjijo/se>
+-   <https://github.com/arimanyus/warrenduffer>
 
 ### OSS: JAVASCRIPT: HFT
 
@@ -1370,6 +1406,7 @@
 -   <https://medium.com/@ashleydavis75/backtesting-trading-strategies-with-javascript-73233524ecda>
 -   <https://eodhd.com/financial-academy/backtesting-strategies-examples/backtesting-trading-strategies-with-javascript/>
 -   <https://eodhistoricaldata.com/financial-academy/backtesting-strategies-examples/backtesting-trading-strategies-with-javascript/>
+-   <https://github.com/DresdenGman/EPSILON-trading-simulator>
 
 ### OSS: JAVASCRIPT: TRADES ONLY
 
@@ -1438,6 +1475,7 @@
 -   <https://github.com/folknor/pine-tools>
 -   <https://github.com/nullarch/resin>
 -   <https://github.com/heyphat/piner>
+-   <https://github.com/QuantPad/pine-runner>
 
 ### OSS: JAVASCRIPT: OPTIMIZE
 
@@ -1581,6 +1619,10 @@
 -   <https://github.com/jason8745/llm-agent-trader>
 -   <https://github.com/Novals83/5min-btc-polymarket>
 -   <https://github.com/ZhuLinsen/alphasift>
+-   <https://github.com/zadescoxp/calibrain-harness>
+-   <https://github.com/stefan-jansen/machine-learning-for-trading/blob/62d73cb2a5e5bf1173a2dae0d700bb27c174e7b8/05_synthetic_data%2F02_tailgan_tail_risk.ipynb>
+-   <https://github.com/OpenByteInc/QuantDinger>
+-   <https://github.com/arimanyus/warrenduffer>
 
 ## OSS: AI / RL / DRL / REINFORCEMENT LEARNING
 
@@ -1592,6 +1634,7 @@
 -   <https://github.com/One-to-1/stocktrading-with-reinforcement-learning>
 -   <https://github.com/theanh97/Deep-Reinforcement-Learning-with-Stock-Trading>
 -   <https://github.com/financialcomputingucl/drl_for_active_high_frequency_trading>
+-   <https://github.com/stefan-jansen/machine-learning-for-trading/blob/62d73cb2a5e5bf1173a2dae0d700bb27c174e7b8/21_rl_execution_hedging%2F06_inverse_reinforcement_learning.ipynb>
 
 ## OSS: TOPICS
 

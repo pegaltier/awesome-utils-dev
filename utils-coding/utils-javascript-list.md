@@ -322,6 +322,7 @@
 -   <https://github.com/AykutSarac/jsoncrack.com>
 -   <https://github.com/lirantal/is-website-vulnerable>
 -   <https://github.com/Hopding/js-visualizer-9000-client>
+-   <https://github.com/javascriptdata/dnotebook>
 
 ## TOOLS: BUILD
 
@@ -329,6 +330,7 @@
 -   <https://github.com/oxc-project/oxc>
 -   <https://github.com/guybedford/es-module-shims>
 -   <https://github.com/egoist/esbuild-register>
+-   <https://github.com/oxc-project/oxc-factory>
 
 ## FRAMEWORK: FRONTEND
 
@@ -452,6 +454,7 @@
 -   <https://github.com/alovajs/alova>
 -   <https://github.com/axios/axios>
 -   <https://github.com/unjs/ofetch>
+-   <https://github.com/JustinBeckwith/retry-axios>
 
 ## LIB: HTTP OTHERS
 
@@ -627,6 +630,7 @@
 -   <https://github.com/bytecodealliance/jco>
 -   <https://github.com/CanadaHonk/porffor>
 -   <https://github.com/bytecodealliance/endive>
+-   <https://github.com/pithings/unkernel>
 
 ## LIB: VALIDATION
 
@@ -679,6 +683,7 @@
 -   <https://github.com/mnasyrov/ditox>
 -   <https://github.com/radzserg/rsdi>
 -   <https://github.com/wessberg/DI>
+-   <https://github.com/webiny/di>
 
 ## LIB: LOCALE
 
@@ -1198,6 +1203,8 @@
 -   <https://github.com/LuxAlgo/Vela>
 -   <https://github.com/d3fc/d3fc>
 -   <https://github.com/apexcharts/apexcharts.js>
+-   <https://github.com/Kanaries/graphic-walker>
+-   <https://github.com/javascriptdata/dnotebook>
 
 ## LIB: DATAVIZ / HEATMAP
 
@@ -1288,6 +1295,7 @@
 -   <https://github.com/bbc/peaks.js>
 -   <https://github.com/dgmjs/dgmjs>
 -   <https://github.com/Recappi/sdk>
+-   <https://github.com/spite/ccapture.js>
 
 ## LIB: 2D/3D/VR
 
@@ -1791,6 +1799,7 @@
 -   <https://github.com/nocode-js/mini-canvas-editori>
 -   <https://joshbradley.me/object-collisions-with-canvas/>
 -   <https://github.com/shuding/apple-pencil-safari-api-test>
+-   <https://github.com/spite/ccapture.js>
 
 ## CANVAS / EXAMPLE
 

@@ -55,6 +55,7 @@
 -   <https://github.com/hampusborgos/country-flags>
 -   <https://github.com/subhadeeproy3902/mvpblocks>
 -   <https://github.com/hsuanyi-chou/shadcn-ui-expansions>
+-   <https://github.com/meta/astryx>
 
 ## OSS: TOOLS
 
@@ -379,6 +380,7 @@
 -   <https://story.to.design/>
 -   <https://component.gallery/>
 -   <https://designsystems.surf/>
+-   <https://github.com/meta/astryx>
 
 ## LEARN
 

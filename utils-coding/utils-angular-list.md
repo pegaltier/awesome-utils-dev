@@ -2035,6 +2035,7 @@ Learn the best way to make your objects immutable.
 -   <https://github.com/pahen/madge>
 -   <https://github.com/rome/tools>
 -   <https://www.hawkeyeapp.dev/>
+-   <https://github.com/pangular-inspector/devtools>
 
 ## ECOSYSTEM: LIB: LAZY
 
@@ -3394,6 +3395,7 @@ Learn how to build mobile applications using angular. You will find many cross p
 -   <https://nrwl.io/nx>
 -   <https://nstudio.io/xplat>
 -   <https://github.com/nstudio/xplat>
+-   <https://github.com/ng-native/ng-native>
 -   <http://www.hybridtonative.com/>
 -   <http://gonehybrid.com/build-your-first-mobile-app-with-ionic-2-angular-2/>
 -   <http://angularjs.blogspot.fr/2016/03/code-reuse-in-angular-2-native-mobile.html>
@@ -3409,7 +3411,6 @@ Learn how to build mobile applications using angular. You will find many cross p
 -   <https://www.quora.com/What-are-the-key-difference-between-ReactNative-and-NativeScript>
 -   <http://www.syntaxsuccess.com/viewarticle/using-nativescript-with-angular-2.0>
 -   <https://dev.to/devinshoemaker/build-cross-platform-applications-in-a-monorepo-with-nx-ionic-and-capacitor-6f8>
--   <https://github.com/ng-native/ng-native>
 
 ## ECOSYSTEM: COMPARAISON
 

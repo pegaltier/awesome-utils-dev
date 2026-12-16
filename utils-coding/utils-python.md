@@ -23,7 +23,11 @@
 
 -   [LIB: DEVTOOLS: EXTRA](#lib-devtools-extra)
 
--   [LIB](#lib)
+-   [LIB: ALL](#lib-all)
+
+-   [LIB: LLM](#lib-llm)
+
+-   [LIB: GPU](#lib-gpu)
 
 -   [GPT](#gpt)
 
@@ -133,6 +137,10 @@ pip -V
 -   <https://github.com/vietnh1009/ASCII-generator>
 -   <https://github.com/threestudio-project/threestudio>
 -   <https://github.com/krypton-byte/neonize>
+
+## LIB: LLM
+
+-   <https://github.com/avbiswas/fast-rlm>
 
 ## LIB: GPU
 

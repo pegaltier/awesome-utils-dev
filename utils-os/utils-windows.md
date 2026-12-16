@@ -32,6 +32,7 @@
 ## TOOLS: OSS
 
 -   <https://github.com/cmderdev/cmder>
+-   <https://github.com/Koimsurai/Arke>
 -   <https://github.com/kando-menu/kando>
 -   <https://github.com/adventdevinc/kudu>
 -   <https://github.com/microsoft/PowerToys>
@@ -45,6 +46,7 @@
 ## TOOLS: EMULATE
 
 -   <https://github.com/TibixDev/winboat>
+-   <https://github.com/mxhm11cr/WSM>
 
 ## SSH KEY
 

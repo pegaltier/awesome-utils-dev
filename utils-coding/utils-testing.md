@@ -109,6 +109,7 @@
 -   <https://angularplayground.it/>
 -   <https://testing-playground.com/>
 -   <https://crossbrowsertesting.com/>
+-   <https://github.com/ngocanhnckh/renderlint>
 
 ## TOOLS: MOBILE
 
@@ -144,6 +145,7 @@
 -   <https://github.com/nut-tree/nut.js>
 -   <https://github.com/lorenzofox3/zora>
 -   <https://github.com/tester-army/e2e>
+-   <https://github.com/mizchi/mutator>
 
 ## UTILS: MOCK
 

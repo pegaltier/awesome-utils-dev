@@ -118,6 +118,7 @@
 -   <https://gentools.io/>
 -   <https://nutilz.com/>
 -   <https://jsonic.io>
+-   <https://cv.cm/en/>
 
 ## ONLINE TOOLS: DEV
 
@@ -185,6 +186,7 @@
 -   <https://github.com/AykutSarac/jsonvisio.com>
 -   <https://github.com/johannesjo/super-productivity>
 -   <https://github.com/uwidev/life-disciplines-projects>
+-   <https://github.com/lexifina/global-law>
 
 ## OSS: TRAVEL
 
@@ -206,6 +208,7 @@
 -   <https://github.com/pedroslopez/whatsapp-web.js>
 -   <https://github.com/Secreto31126/whatsapp-api-js>
 -   <https://github.com/felipeDS91/whatsapp-api>
+-   <https://github.com/NdoleStudio/httpsms>
 
 ## OSS: SOCIAL NETWORK
 
@@ -262,6 +265,7 @@
 ## OSS: COMPUTER
 
 -   <https://github.com/safing/portmaster>
+-   <https://github.com/LewisOrton/tailremote>
 
 ## OSS: EMAIL
 
@@ -269,6 +273,7 @@
 -   <https://github.com/Mail-0/Zero>
 -   <https://github.com/elie222/inbox-zero>
 -   <https://github.com/pimalaya/himalaya>
+-   <https://github.com/louis49/purgatorius>
 
 # OSS: ASSETS
 
@@ -355,6 +360,7 @@
 -   <https://github.com/codewithsiddique-04/autoeditor>
 -   <https://github.com/Augani/openreel-video>
 -   <https://github.com/webadderallorg/Recordly>
+-   <https://github.com/OpenShot/openshot-qt>
 
 ## OSS: VIDEO DOWNLOAD
 
@@ -388,6 +394,7 @@
 -   <https://github.com/Stirling-Tools/Stirling-PDF>
 -   <https://github.com/OpenAEC-Foundation/open-pdf-studio>
 -   <https://github.com/storytold/wordcraft>
+-   <https://github.com/NYLLON-SOFTWARE/SignuDoc>
 
 ## OSS: SPREADSHEET
 
@@ -427,6 +434,7 @@
 -   <https://github.com/fatedier/frp>
 -   <https://www.telerik.com/fiddler>
 -   <https://www.charlesproxy.com/>
+-   <https://github.com/everywall/ladder>
 
 ## OSS: COMPANY / STARTUP
 
@@ -549,6 +557,8 @@
 -   <https://github.com/KRTirtho/spotube>
 -   <https://github.com/movie-web/movie-web>
 -   <https://github.com/Viren070/AIOStreams>
+-   <https://github.com/biolend83/tubehaus>
+-   <https://github.com/Minireel/HGhub>
 
 ## Social network
 

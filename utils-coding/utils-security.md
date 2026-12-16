@@ -174,6 +174,7 @@
 -   <https://github.com/Cryakl/Ultimate-RAT-Collection>
 -   <https://github.com/NationalSecurityAgency/ghidra>
 -   <https://github.com/Nightmare-Eclipse/YellowKey>
+-   <https://github.com/BitterSecurity/Decepticon>
 -   <https://github.com/KatrielMoses/MailAccess>
 -   <https://github.com/Whitecat18/Javahexor>
 -   <https://github.com/KeygraphHQ/shannon>
@@ -182,6 +183,8 @@
 -   <https://github.com/vigolium/vigolium>
 -   <https://github.com/dstotijn/hetty>
 -   <https://github.com/BaaRai/ARTEX>
+-   <https://github.com/N1nEmAn/sapper-v2>
+-   <https://github.com/moonD4rk/HackBrowserData>
 
 ## TOOLS: OSS: DEFENSIVE
 
@@ -238,6 +241,7 @@
 -   <https://github.com/D3Ext/WEF>
 -   <https://github.com/google/magika>
 -   <https://github.com/anonympins/fingerprint>
+-   <https://github.com/qybaihe/bla>
 
 ## UTILS
 

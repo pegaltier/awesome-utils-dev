@@ -80,6 +80,8 @@
 
 -   [LIBS: CRON](#libs-cron)
 
+-   [LIBS: GPU](#libs-gpu)
+
 -   [LIBS: BULK](#libs-bulk)
 
 -   [LIBS: TESTING](#libs-testing-1)
@@ -215,6 +217,7 @@
 -   <https://github.com/nodejs/node>
 -   <https://github.com/oven-sh/bun>
 -   <https://github.com/6over3/hako>
+-   <https://github.com/typenoon/tsn>
 -   <https://github.com/PerryTS/perry>
 -   <https://github.com/denoland/deno>
 -   <https://github.com/elide-dev/elide>
@@ -222,6 +225,7 @@
 -   <https://github.com/ScelarOrg/Nodepod>
 -   <https://github.com/macaly/almostnode>
 -   <https://github.com/bluejs-team/Bluejs>
+-   <https://github.com/sproutboat/sproutd>
 -   <https://github.com/vercel-labs/scriptc>
 -   <https://github.com/lucid-softworks/lumen>
 -   <https://github.com/JetCrabCollab/JetCrab>
@@ -640,8 +644,9 @@
 -   <https://github.com/breejs/bree>
 
 ## LIBS: GPU
--    <https://github.com/rapidsai/node>
--    <https://github.com/gpujs/gpu.js>  
+
+-   <https://github.com/rapidsai/node>
+-   <https://github.com/gpujs/gpu.js>  
 
 ## LIBS: BULK
 
@@ -812,6 +817,7 @@
 -   <https://github.com/lirantal/nodejs-cli-apps-best-practices>
 -   <https://michael-kuehnel.de/tooling/2018/03/22/helpers-and-tips-for-npm-run-scripts.html>
 -   <https://github.com/wezterm/wezterm>
+-   <https://github.com/bloomberg/stricli>
 
 ## LIBS: INSTALL / COMPILE
 
