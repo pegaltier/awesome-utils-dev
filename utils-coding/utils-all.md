@@ -81,6 +81,8 @@
 -   <https://github.com/ryanburgess/engineer-manager>
 -   <https://github.com/patchy631/ai-engineering-hub>
 -   <https://github.com/kitspace/awesome-electronics>
+-   <https://github.com/open-lists/awesome-dev-tools>
+-   <https://github.com/open-lists/awesome-local-dev>
 -   <https://github.com/zudochkin/awesome-newsletters>
 -   <https://github.com/tuvtran/project-based-learning>
 -   <https://github.com/orsinium/generated-awesomeness>
