@@ -1762,6 +1762,7 @@
 -   <https://github.com/getzep/graphiti>
 -   <https://github.com/sentrux/sentrux>
 -   <https://github.com/Pipelex/pipelex>
+-   <https://github.com/genkit-ai/genkit>
 -   <https://github.com/joinly-ai/joinly>
 -   <https://github.com/emcie-co/parlant>
 -   <https://github.com/mastra-ai/mastra>
@@ -1772,6 +1773,7 @@
 -   <https://github.com/google/adk-python>
 -   <https://github.com/PySpur-Dev/pyspur>
 -   <https://github.com/coinbase/agentkit>
+-   <https://github.com/microsoft/autogen>
 -   <https://github.com/phidatahq/phidata>
 -   <https://github.com/cloudflare/agents>
 -   <https://github.com/bytebot-ai/bytebot>
@@ -1788,6 +1790,7 @@
 -   <https://github.com/sooryathejas/METATRON>
 -   <https://github.com/humanlayer/humanlayer>
 -   <https://github.com/microsoft/magentic-ui>
+-   <https://github.com/langchain-ai/langchain>
 -   <https://github.com/BuilderIO/agent-native>
 -   <https://github.com/agentlabs-dev/openator>
 -   <https://github.com/cuga-project/cuga-agent>
