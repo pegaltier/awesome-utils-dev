@@ -1273,6 +1273,7 @@
 -   <https://openart.ai/suite/replace-character/openart-replace-character-body>
 -   <https://www.mimicpc.com/workflows/faceswap-with-flux-klein-9b-fp8-fast-faceswap-with-flux-klein>
 -   <https://www.runcomfy.com/comfyui-workflows/flux-klein-face-swap-in-comfyui-seamless-ai-face-replacement>
+-   <https://www.spokesx.com/>
 
 ## TOOLS: VIDEO LIPSYNC
 
