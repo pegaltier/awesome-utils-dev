@@ -501,6 +501,7 @@
 -   <https://smithery.ai/>
 -   <https://glama.ai/>
 -   <https://alexandria.firecrawl.dev/>
+-   <https://korean-romanize.pages.dev/home>
 
 ## TOOLS: PROMPT
 
