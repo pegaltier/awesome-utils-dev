@@ -617,6 +617,7 @@
 -   <https://portkey.ai/>
 -   <https://models.dev/>
 -   <https://muapi.ai/>
+-   <https://qcode.cc/>
 
 ## TOOLS: AUTOMATE
 
