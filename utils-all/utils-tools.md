@@ -116,6 +116,7 @@
 -   <https://raugen.com/toolbox>
 -   <https://mini-tools.uk/>
 -   <https://gentools.io/>
+-   <https://file.pizza/>
 -   <https://nutilz.com/>
 -   <https://jsonic.io>
 -   <https://cv.cm/en/>
@@ -239,6 +240,7 @@
 -   <https://github.com/rejetto/hfs>
 -   <https://github.com/p2r3/convert>
 -   <https://github.com/wesm/msgvault>
+-   <https://github.com/kern/filepizza>
 -   <https://github.com/C4illin/ConvertX>
 -   <https://github.com/internxt/drive-web>
 -   <https://github.com/cloudreve/cloudreve>

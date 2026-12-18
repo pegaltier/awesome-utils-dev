@@ -1143,6 +1143,11 @@
 -   <https://github.com/spdustin/ChatGPT-AutoExpert>
 -   <https://github.com/pionxzh/chatgpt-exporter>
 
+## TOOLS: COMPUTER USE
+
+-   <https://github.com/lymvista/DeskDive>
+-   <https://github.com/walidboulanouar/freefall>
+
 ## TOOLS: TEXT / DOCS / PDF
 
 -   <https://pdf.ai/>

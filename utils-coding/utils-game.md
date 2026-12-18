@@ -89,3 +89,8 @@
 -   <https://github.com/ConorTttttt/turbo-kart>
 -   <https://github.com/OnlyShoky/Procedural-Animation>
 -   <https://github.com/viktorkav/uno-com-escada>
+
+## PLAY ONLINE
+
+-   <https://ride.latyr.dev/>
+-   <https://patch.gg/games/blendi/nocturne>
