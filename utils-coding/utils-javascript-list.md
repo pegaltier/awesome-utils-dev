@@ -1722,6 +1722,12 @@
 -   <https://github.com/artilleryio/artillery>
 -   <https://github.com/Meldiron/faker-generator>
 
+## LIB: FORMAL VERIFICATION
+
+-   <https://github.com/aidenybai/tla-ts>
+-   <https://github.com/tlaplus/tlaplus>
+-   <https://github.com/mattzcarey/everystate>
+
 ## LIB: SECURITY
 
 -   <https://github.com/brix/crypto-js>
