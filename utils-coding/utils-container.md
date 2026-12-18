@@ -225,6 +225,7 @@ RUN ls
 -   <https://github.com/felixfbecker/semantic-release-docker>
 -   <https://github.com/JonasAlfredsson/docker-nginx-certbot>
 -   <https://labs.play-with-docker.com/>
+-   <https://github.com/motsell/compose-check>
 
 ## DOCKER PROXY
 
