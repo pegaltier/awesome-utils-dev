@@ -45,6 +45,7 @@
 -   <https://imagecompressor.com>
 -   <https://shapeshifter.design>
 -   <https://www.handwriting-generator.com>
+-   <https://snapshrinktools.com>
 
 ## OSS: UI
 
