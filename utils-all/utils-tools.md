@@ -120,6 +120,7 @@
 -   <https://nutilz.com/>
 -   <https://jsonic.io>
 -   <https://cv.cm/en/>
+-   <https://freeprintertestpage.com/>
 
 ## ONLINE TOOLS: DEV
 
