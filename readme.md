@@ -56,6 +56,7 @@
 -   [GraphQL](utils-coding/utils-graphql.md)
 -   [Database](utils-coding/utils-database.md)
 -   [More](utils-coding/)
+-   [st2-dev-cli](https://github.com/swarajt2/st2-dev-cli) - Zero-dependency Node.js CLI & SDK for Indian GSTIN Mod-36 validation, email typo/MX/DMARC checks, and webpage-to-LLM-Markdown extraction.
 
 ## Infrastructure
 
