@@ -70,6 +70,7 @@
 ## TOOLS: ALL
 
 -   <https://readme.com/>
+-   <https://kunavo.com/tools/api-error-diagnoser>
 -   <https://pipedream.com/>
 -   <https://serviceweaver.dev/>
 -   <https://stoplight.io/studio>
