@@ -20,6 +20,7 @@
 -   <https://github.com/arvids-unavailable/openGym>
 -   <https://github.com/DuarteSantos8/openGym>
 -   <https://github.com/wheresryan22/anatomy>
+-   <https://www.prefecturestea.com/caffeine-half-life-calculator>
 
 ## Food
 
