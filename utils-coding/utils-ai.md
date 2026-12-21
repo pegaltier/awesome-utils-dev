@@ -1964,6 +1964,7 @@
 -   <https://github.com/tobi/qmd>
 -   <https://github.com/firecrawl/firecrawl-mcp-server>
 -   <https://github.com/openai/mcpfs>
+-   <https://memos.day/docs/integrations/mcp/>
 
 ## LIB: BPE
 
