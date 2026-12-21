@@ -1432,6 +1432,7 @@
 -   <https://github.com/supermemoryai/supermemory>
 -   <https://github.com/TencentCloud/TencentDB-Agent-Memory>
 -   <https://github.com/louis030195/hyperconsciousness>
+-   <https://github.com/ClickHouse/loom>
 
 ## TOOLS: OFFLINE / LOCAL
 
