@@ -501,6 +501,7 @@
 -   <https://smithery.ai/>
 -   <https://glama.ai/>
 -   <https://alexandria.firecrawl.dev/>
+-   <https://alfredplease.app/guides/connect-saved-posts-to-claude-and-chatgpt-mcp>
 
 ## TOOLS: PROMPT
 
