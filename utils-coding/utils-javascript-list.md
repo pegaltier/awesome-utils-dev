@@ -1302,6 +1302,7 @@
 -   <https://github.com/oframe/ogl>
 -   <https://github.com/ct-js/ct-js>
 -   <https://github.com/Niekes/d3-3d>
+-   <https://github.com/shuding/cobe>
 -   <https://github.com/dagrejs/dagre>
 -   <https://github.com/google/swissgl>
 -   <https://github.com/skanaar/graphre>
