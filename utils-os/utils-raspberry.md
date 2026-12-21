@@ -132,6 +132,8 @@ crontab -l ==> show
 -   <https://www.hackster.io/electropeak/pir-motion-sensor-how-to-use-pirs-w-arduino-raspberry-pi-18d7fa>
 -   <https://www.seeedstudio.com/blog/2019/08/03/pir-sensor-introduction-and-how-pir-motion-sensor-works-with-arduino-and-raspberry-pi/>
 -   <https://pimylifeup.com/raspberry-pi-motion-sensor/>
+-   <https://raspberry.tips/en/raspberrypi-tutorials/raspberry-pi-sensors-overview>
+-   <https://raspberry.tips/en/raspberrypi-einsteiger/raspberry-pi-5-rfid-rc522-guide>
 
 ## Camera
 
