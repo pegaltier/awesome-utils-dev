@@ -501,6 +501,7 @@
 -   <https://smithery.ai/>
 -   <https://glama.ai/>
 -   <https://alexandria.firecrawl.dev/>
+-   <https://thefacereport.com/plugin>
 
 ## TOOLS: PROMPT
 
