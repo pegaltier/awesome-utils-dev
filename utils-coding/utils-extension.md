@@ -21,6 +21,7 @@
 -   <https://github.com/extend-chrome/clipboard>
 -   <https://github.com/extension-js/extension.js>
 -   <https://github.com/addyosmani/save-image-as>
+-   <https://github.com/swole/stackboard>
 
 ## INJECT
 
