@@ -1244,6 +1244,7 @@
 -   <https://www.craiyon.com/>
 -   <https://www.rundiffusion.com/>
 -   <https://www.easydiffusion.online/>
+-   <https://splitimagegrid.com/>
 
 ## TOOLS: VIDEO
 
