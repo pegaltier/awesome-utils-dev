@@ -1022,6 +1022,7 @@
 -   <https://github.com/Soushi888/ai-rules-and-workflows>
 -   <https://github.com/GoogleChrome/modern-web-guidance>
 -   <https://github.com/awesome-skills/code-review-skill>
+-   <https://github.com/Newzil-git/3DWorldBuilding.skill>
 -   <https://github.com/KhazP/vibe-coding-prompt-template>
 -   <https://github.com/forrestchang/andrej-karpathy-skills>
 -   <https://github.com/fugazi/test-automation-skills-agents>

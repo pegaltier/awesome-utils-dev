@@ -219,6 +219,7 @@
 -   <https://github.com/joaompneves/tsviz>
 -   <https://github.com/cevek/ttypescript>
 -   <https://github.com/johnlindquist/kit>
+-   <https://github.com/dsherret/ts-morph>
 -   <https://github.com/chenglou/freerange>
 -   <https://github.com/DanielXMoore/Civet>
 -   <https://github.com/microsoft/rushstack>
@@ -241,6 +242,7 @@
 ## EXTENSION
 
 -   <https://github.com/rccyx/typyx>
+-   <https://github.com/reylosql/reylo>
 -   <https://github.com/unional/type-plus>
 -   <https://github.com/sindresorhus/type-fest>
 -   <https://github.com/ts-essentials/ts-essentials>

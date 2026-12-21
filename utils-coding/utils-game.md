@@ -41,6 +41,7 @@
 -   <https://github.com/shrekshao/gltf-avatar-threejs>
 -   <https://github.com/ProjectUnifree/unifree>
 -   <https://github.com/opengaming/osgameclones>
+-   <https://github.com/WhiteTowerAI/ohmygame>
 -   <https://github.com/ChloeLiang/rhythm-game>
 -   <https://github.com/hydralauncher/hydra>
 -   <https://github.com/Noniv/snowflow_demo>
