@@ -437,6 +437,7 @@
 -   <https://www.telerik.com/fiddler>
 -   <https://www.charlesproxy.com/>
 -   <https://github.com/everywall/ladder>
+-   <https://github.com/DavidVoitenko/proxy-workbench>
 
 ## OSS: COMPANY / STARTUP
 
