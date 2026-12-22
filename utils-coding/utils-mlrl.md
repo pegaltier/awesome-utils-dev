@@ -17,8 +17,13 @@ in RL the goal is to maximize the "Reward function" so it uses a gradiant ascent
 
 ## RL
 
-to learn it needs as input a list of episodes, example for go game an episode is entire match, for a car game its when the car start moving and end when it crash.  
-we want the model to update it's model parameters such as it gives high probability of action which result in high proba of rewards and when we average on all the episodes the rewards is high
+- an episode is one full run of a task from start to finish. example for go game an episode is entire match, for a car game its when the car start moving and end when it crash. it can be also a hardlimit like 100 steps or 1 coding task
+- a rollout is the actual sequence of agent–environment interactions (states, actions, rewards, log-probs) collected from a policy
+- a batch is the slice of that data grouped (or transitions only) together for inference or a gradient update and network weights updates
+- goal: we want the model to update it's model parameters such as it gives high probability of action which result in high proba of rewards and when we average on all the episodes the rewards is high
+- rollout ≠ episode: Truncating a rollout at step T does not automatically mean the episode ended—you still need done/truncation flags so value targets and returns don't bleed across resets.
+- train batch ≠ rollout size: In LLM RL frameworks, a rollout batch of 512 responses might be processed in smaller microbatches to fit VRAM, and in off-policy RL, a training batch usually isn't a rollout at all.
+
 
 ## Optimization
 
