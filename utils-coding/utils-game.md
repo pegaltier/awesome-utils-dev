@@ -91,10 +91,19 @@
 -   <https://github.com/OnlyShoky/Procedural-Animation>
 -   <https://github.com/viktorkav/uno-com-escada>
 
+## PLAY LIST
+
+-   <https://x.com/jev_chat/status/2135184983405023476>
+
 ## PLAY ONLINE
 
 -   <https://ride.latyr.dev/>
+-   <https://below-the-radar.mindblown.ai/>
 -   <https://rallybenchbymatthewabides.xyz/> *
 -   <https://patch.gg/games/blendi/nocturne>
 -   <https://vale-drive.basicdough1.chatgpt.site/play>
--   <https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA>
+-   <https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA> *
+-   <https://0xamargheriti.itch.io/avalanche-resort-2027>
+-   <https://thomasma-labs.com/experiments/sand-sim-racing/app/>
+-   <https://thomasma-labs.com/experiments/sand-sim-racing/app/?solo=>
+-   <https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz?sk=kQ7u0Ou0XD5TywQZg23w_A>
