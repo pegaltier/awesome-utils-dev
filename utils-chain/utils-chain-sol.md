@@ -16,6 +16,7 @@
 -   <https://github.com/SurfSolana/SolSurfer>
 -   <https://github.com/oboshto/tradie>
 -   <https://github.com/hexishq/velos>
+-   <https://github.com/lasiimov-app/memecoin-rug-check>
 
 ## OSS: SWAP
 
@@ -41,6 +42,7 @@
 
 -   <https://docs.raydium.io/sdk-api/typescript-sdk>
 -   <https://api.solenrich.com/>
+-   <https://lasiimov.com/developers>
 
 ## SITES
 
