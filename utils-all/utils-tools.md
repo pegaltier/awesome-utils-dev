@@ -135,6 +135,7 @@
 -   <https://raugen.com/toolbox>
 -   <https://online-video-cutter.com/>
 -   <https://www.videokit.cc/en/video-splitter>
+-   <https://offlinegifeditor.com/>
 
 ## OSS: ALL
 
