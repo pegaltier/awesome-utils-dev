@@ -2466,6 +2466,7 @@
 -   <https://github.com/pedramamini/Maestro>
 -   <https://github.com/superset-sh/superset>
 -   <https://github.com/paperclipai/paperclip>
+-   <https://alook.ai>
 -   <https://github.com/Ivy-Interactive/Ivy-Tendril>
 -   <https://github.com/awslabs/multi-agent-orchestrator>
 
