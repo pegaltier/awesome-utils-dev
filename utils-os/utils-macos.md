@@ -93,6 +93,7 @@
 -   <https://apps.apple.com/us/app/magnet/id441258766?mt=12>
 -   <https://github.com/Kruszoneq/macUSB>
 -   <https://github.com/conrader/plainsay>
+-   <https://heycue.io/> - Local-first macOS & Windows AI meeting notes, live transcription, and voice dictation (on-device Gemma 4)
 -   <https://github.com/Cam396/ProjectMalum>
 
 ## ARTIFICIAL INTELLIGENCE
