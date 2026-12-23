@@ -223,6 +223,7 @@
 ## PAYMENT
 
 -   <https://truelayer.com/>
+-   <https://plandalf.com/docs/api/checkouts>
 
 ## AUDIO GENERATION
 
