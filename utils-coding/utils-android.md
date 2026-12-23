@@ -47,6 +47,7 @@
 -   <https://github.com/jossephus/chuchu>
 -   <https://github.com/ateymoori/oh-my-android>
 -   <https://github.com/chaquo/chaquopy>
+-   <https://github.com/apkpy-project/repo-apkpy>
 
 ## GRADLE CLEAN CACHE
 
