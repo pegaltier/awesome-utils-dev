@@ -1268,6 +1268,7 @@
 -   <https://www.visionstory.ai/>
 -   <https://dreamina.capcut.com/>
 -   <https://videotranslator.org/>
+-   <https://marly.studio/>
 
 ## TOOLS: VIDEO FACE
 
