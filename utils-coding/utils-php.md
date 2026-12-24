@@ -106,6 +106,7 @@ More infos:
 
 -   <https://www.infinityfree.com/>
 -   <https://googiehost.com/>
+-   <https://html5advent.com/guides/best-hosting-for-laravel> Laravel server requirements and deployment (PHP extensions, Nginx root on public/, Supervisor queue worker, scheduler cron) with dated hosting prices
 
 ## SECURITY
 
