@@ -155,6 +155,7 @@
 -   <https://svgporn.com>
 -   <https://haikei.app>
 -   <https://bgjar.com>
+-   <https://warpimage.com/dev/displacement-map-generator>
 
 ## PHOTOS
 
