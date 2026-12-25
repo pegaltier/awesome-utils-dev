@@ -141,6 +141,7 @@ pip -V
 ## LIB: LLM
 
 -   <https://github.com/avbiswas/fast-rlm>
+-   <https://github.com/NyxSynth/nyxsynth-mcp>
 
 ## LIB: GPU
 
