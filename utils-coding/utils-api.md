@@ -243,6 +243,7 @@
 -   <https://htmlpdfapi.com>
 -   <https://www.html2pdfrocket.com>
 -   <https://restpack.io/html2pdf>
+-   <https://pdf.mintapis.com/html-to-pdf-api>
 
 ## GEOLOCATION
 
