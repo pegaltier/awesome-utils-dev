@@ -2608,3 +2608,4 @@
 
 -   <https://github.com/huggingface/datasets>
 -   <https://github.com/Avik-Jain/100-Days-Of-ML-Code>
+-   [AllAITools](https://allaitools.app/) - Curated, editorially reviewed directory of 107+ AI tools and foundation models across 18 categories with verified pricing tiers, side-by-side comparisons, and a local AI Stack builder.
