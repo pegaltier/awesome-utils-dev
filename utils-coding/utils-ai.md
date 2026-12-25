@@ -1735,6 +1735,7 @@
 -   <https://github.com/cloudflare/agentic-inbox>
 -   <https://github.com/msitarzewski/agency-agents>
 -   <https://betterstack.com/community/guides/ai/just-bash-simulated/>
+-   <https://github.com/carbium-sh/carbium-js/tree/main/packages/ai-sdk>
 -   <https://ddewhurst.com/blog/just-bash-a-full-shell-in-pure-typescript-for-ai-agents/>
 
 ## LIB: AGENTIC CODE MODE
