@@ -1264,6 +1264,7 @@
 -   <https://www.nextify.ai/>
 -   <https://app.enhancor.ai/>
 -   <https://playground.bfl.ai>
+-   <https://www.elabsai.com/>
 -   <https://www.magnific.com/>
 -   <https://www.visionstory.ai/>
 -   <https://dreamina.capcut.com/>
