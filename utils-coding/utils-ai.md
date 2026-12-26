@@ -635,6 +635,7 @@
 -   <https://applicantai.com/>
 -   <https://www.usebraintrust.com/>
 -   <https://github.com/ai-job-search-dev/ai-job-search>
+-   <https://offerwoo.com/en/>
 
 ## TOOLS: OSS
 
