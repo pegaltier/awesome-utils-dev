@@ -28,6 +28,8 @@
 -   <https://getgreenshot.org/>
 -   <https://www.scootersoftware.com/>
 -   <https://www.mythicsoft.com/agentransack/>
+-   <https://protagonistlabs.app/cronlabs/>
+-   <https://protagonistlabs.app/frostpane/>
 
 ## TOOLS: OSS
 
