@@ -1318,6 +1318,7 @@
 -   <https://github.com/alaa-eddine/tokenloom>
 -   <https://github.com/johannschopplich/toon>
 -   <https://github.com/erkamyaman/sleepytoken>
+-   <https://llmcost.tech/>
 
 ## TOOLS: HACKING / SECURITY
 
