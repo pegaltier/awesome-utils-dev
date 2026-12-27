@@ -1913,6 +1913,7 @@
 
 ## LIB: MCP
 
+-   <https://github.com/adityawirawan002/solana-rug-swap-mcp>
 -   <https://github.com/modelcontextprotocol/typescript-sdk>
 -   <https://github.com/ChromeDevTools/chrome-devtools-mcp>
 -   <https://github.com/cloudflare/mcp-server-cloudflare>
