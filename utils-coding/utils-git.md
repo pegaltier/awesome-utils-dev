@@ -64,6 +64,7 @@
 -   <https://github.com/jamesgeorge007/github-activity-readme>
 -   <https://github.com/conventional-changelog/commitlint>
 -   <https://github.com/toplenboren/simple-git-hooks>
+-   <https://github.com/metraflaxtech-png/branchweft>
 -   <https://github.com/sindresorhus/refined-github>
 -   <https://github.com/github/github-app-js-sample>
 -   <https://github.com/nemisj/git-removed-branches>
