@@ -1296,6 +1296,7 @@
 -   <https://www.ai-sesame.com/>
 -   <https://elevenlabs.io/>
 -   <https://sondeas.com/>
+-   <https://cleanvideosound.com/>
 
 ## TOOLS: MUSIC
 
