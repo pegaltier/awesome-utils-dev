@@ -136,6 +136,7 @@
 ## ACTIONS
 
 -   <https://superci.dev/>
+-   <https://zipline.fast/>
 -   <https://www.blacksmith.sh/>
 -   <https://github.com/nektos/act>
 -   <https://github.com/github/gh-aw>
