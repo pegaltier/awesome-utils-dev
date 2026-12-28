@@ -1232,6 +1232,7 @@
 -   <https://www.headshotpro.com/>
 -   <https://openai.com/dall-e-2>
 -   <https://yeri.ai/>
+-   <https://edittextimage.com/>
 -   <https://huggingface.co/>
 -   <https://modelscope.cn/>
 -   <https://avatarai.me/>
