@@ -48,6 +48,8 @@
 
 ## Various
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action packaging Blood code as WebAssembly npm modules with JS/TS bindings, ABI checks, and CI release validation (MIT).
+
 -   [Ai](utils-coding/utils-ai.md)
 -   [Git](utils-coding/utils-git.md)
 -   [Api](utils-coding/utils-api.md)
