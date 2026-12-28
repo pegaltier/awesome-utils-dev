@@ -27,6 +27,7 @@
 -   <https://polypane.app/>
 -   <https://civicdesign.org/>
 -   <https://github.com/brunopulis/awesome-a11y>
+-   <https://auditseal.newideas.cc/tools/wcag-contrast-eaa-checker/>
 
 ## USER TESTING
 
