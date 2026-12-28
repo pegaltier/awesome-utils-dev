@@ -274,6 +274,7 @@
 -   <https://github.com/TwiN/gatus>
 -   <https://github.com/fclairamb/solidping>
 -   <https://github.com/rustrak/rustrak>
+-   <https://github.com/ZerologCH/monitoring-converter>
 
 ## TOOLS: MONITORING: SASS
 
