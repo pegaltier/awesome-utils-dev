@@ -142,6 +142,7 @@
 <a href="https://code.tutsplus.com/articles/10-best-php-instagram-scripts-widgets--cms-30080">https://code.tutsplus.com/articles/10-best-php-instagram-scripts-widgets--cms-30080</a></p>
 <h3>GROW HACK TOOLS</h3>
 <p><a href="https://hunter.io">https://hunter.io</a><br>
+<a href="https://easyleadcloud.com/tools/mx-email-checker">https://easyleadcloud.com/tools/mx-email-checker</a> (Free DNS MX, SPF &amp; DMARC email checker)<br>
 <a href="https://prospect.io">https://prospect.io</a><br>
 <a href="https://anygrowth.com/">https://anygrowth.com/</a><br>
 <a href="https://www.datananas.com/fr/">https://www.datananas.com/fr/</a><br>
