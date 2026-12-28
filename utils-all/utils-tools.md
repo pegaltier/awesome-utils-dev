@@ -594,6 +594,7 @@
 -   <https://ossdrop.com/>
 -   <https://free-for.dev/#/>
 -   <https://radarmakers.com/>
+-   <https://devdeals.dev/>
 -   <https://alternativeto.net/>
 -   <https://openalternative.co/>
 -   <https://github.com/pluja/awesome-privacy>
