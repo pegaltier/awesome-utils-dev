@@ -13,6 +13,7 @@
 ## LIST
 
 -   <https://github.com/coreyhaines31/marketingskills>
+-   [Verpeak AI Bots Checker](https://verpeak.com/tools/ai-bots-checker) - Free zero-signup checker for 42 AI search/training crawlers (`OAI-SearchBot`, `PerplexityBot`, `GPTBot`) and markdown endpoints (`/robots.txt`, `/llms.txt`, `/pricing.md`).
 -   <https://github.com/LisaDziuba/Marketing-for-Engineers>
 -   <https://github.com/goabstract/Marketing-for-Engineers>
 -   <https://github.com/marketinguys/awesome-gtm-engineering>
