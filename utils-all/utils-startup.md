@@ -38,6 +38,7 @@ https://jatins.gitlab.io/me/why-startup/
 -   <https://tinyacquisitions.com/>
 -   <https://www.indiehackers.com/>
 -   <https://startupaffiliate.io/>
+-   <https://appcanto.com/en> (Unified mobile app revenue dashboard and 21-tool remote MCP for App Store Connect, Google Play, AdMob, AdSense, and GA4, plus free store fee calculator and Apple fiscal payout calendar)
 
 ## Start
 
