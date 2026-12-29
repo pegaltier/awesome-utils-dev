@@ -1713,6 +1713,7 @@
 -   <https://github.com/microsoft/genaiscript>
 -   <https://github.com/dmtrKovalenko/fff.nvim>
 -   <https://github.com/zzet/gortex>
+-   <https://github.com/B1lli/swarm-it>
 
 ## LIB: AGENTIC ALL TOOLS
 
