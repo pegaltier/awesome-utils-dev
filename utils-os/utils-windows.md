@@ -28,6 +28,7 @@
 -   <https://getgreenshot.org/>
 -   <https://www.scootersoftware.com/>
 -   <https://www.mythicsoft.com/agentransack/>
+-   <https://zhitong.xingyuzhitong.com/en/>
 
 ## TOOLS: OSS
 
