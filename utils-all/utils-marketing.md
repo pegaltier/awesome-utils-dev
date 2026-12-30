@@ -137,6 +137,7 @@
 <a href="https://followerwonk.com/">https://followerwonk.com/</a><br>
 <a href="https://snapdatahub.com/">https://snapdatahub.com/</a> (Snapchat creator analytics)<br>
 <a href="https://tkmetrics.com/">https://tkmetrics.com/</a> (TikTok creator analytics)<br>
+<a href="https://igdatahub.com/">https://igdatahub.com/</a> (Instagram creator analytics)<br>
 <a href="https://www.archie.co/">https://www.archie.co/</a><br>
 <a href="https://blog.bufferapp.com/instagram-growth">https://blog.bufferapp.com/instagram-growth</a><br>
 <a href="https://code.tutsplus.com/articles/10-best-php-instagram-scripts-widgets--cms-30080">https://code.tutsplus.com/articles/10-best-php-instagram-scripts-widgets--cms-30080</a></p>
