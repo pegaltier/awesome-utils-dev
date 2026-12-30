@@ -935,4 +935,5 @@ _The programmers Notebook_
 ## Dotfiles
 
 -   [Shawn Axsom](https://github.com/axs221/dotfiles)
+- [WareRushAI](https://warerushai.com) - AI-native multichannel e-commerce inventory, EU VAT invoicing, and 60+ European courier management platform with an official OAuth 2.1 Remote MCP server.
     -   neovim, fish shell, tmuxinator, Hyper.js, etc
