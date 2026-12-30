@@ -120,6 +120,8 @@
 -   <https://nutilz.com/>
 -   <https://jsonic.io>
 -   <https://cv.cm/en/>
+-   <https://amazon-vat.metamirror.club/>
+-   <https://coupang.metamirror.club/>
 
 ## ONLINE TOOLS: DEV
 
