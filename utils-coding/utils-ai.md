@@ -319,6 +319,7 @@
 -   <https://www.therundown.ai>
 -   <https://www.fast.ai>
 -   <https://every.to/>
+-   <https://lidnight.app/en/intel/>
 
 ## TENSOR FIRE
 
