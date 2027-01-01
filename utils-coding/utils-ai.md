@@ -1143,6 +1143,7 @@
 
 -   <https://github.com/spdustin/ChatGPT-AutoExpert>
 -   <https://github.com/pionxzh/chatgpt-exporter>
+-   [ConvoExport](https://microsoftedge.microsoft.com/addons/detail/convoexport/akkapiafnelednmcejjeihoggdccbhle) - Edge extension to export a single ChatGPT or Claude conversation to Markdown, Word, PDF or plain text; runs locally, no account, free 3 exports/day with a one-time Pro unlock (Edge-only for now)
 
 ## TOOLS: COMPUTER USE
 
