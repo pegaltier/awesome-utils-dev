@@ -124,6 +124,7 @@
 ## ONLINE TOOLS: DEV
 
 -   <https://bestjson.com/>
+-   <https://codingwithagents.io/tools/>
 -   <https://devtools.help/>
 -   <https://it-tools.tech/>
 -   <https://transform.tools/>
