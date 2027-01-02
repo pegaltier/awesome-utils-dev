@@ -94,6 +94,7 @@
 -   <https://github.com/Kruszoneq/macUSB>
 -   <https://github.com/conrader/plainsay>
 -   <https://github.com/Cam396/ProjectMalum>
+-   <https://github.com/Meridian-15/mac-runner-care>
 
 ## ARTIFICIAL INTELLIGENCE
 
