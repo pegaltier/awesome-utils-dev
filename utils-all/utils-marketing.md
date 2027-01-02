@@ -35,6 +35,7 @@
 
 -   <https://vimeo.com/>
 -   <https://pitchboom.io>
+-   <https://genplenty.com/>
 -   <https://www.heygen.com/>
 -   <https://www.blotato.com/>
 
